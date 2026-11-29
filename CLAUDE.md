@@ -38,12 +38,19 @@ Non puoi ascoltare l'audio: la sincronia degli effetti e' calcolata sui tempi di
 - `video1/`: FINALE (v13, 54,5 s, solo effetti), approvato da Davis. Flusso lista, ARGUS, LYNX, aggancio. I percorsi sono come nel video 2.
 - `video2/`: IN LAVORAZIONE (v14, 55 s). Sequenza: pagina di apertura "Un solo messaggio di aggancio per iniziare un rapporto commerciale." (4 s) → chat con un solo messaggio ("Ampliamento①, certificazione② e due nuove posizioni③: state cambiando i controlli di qualità?", cliente: "Ma ci conosci già?") → wipe verde con "Da dove arrivano queste informazioni?", "Qual è la linea che le unisce?", tre punti numerati uniti da una linea nel simbolo SIFT e "SIFT, con i suoi software, aggrega e arricchisce i dati che corrispondono alle tue esigenze." con ARGUS aggrega / LYNX arricchisce → scheda "Aldrovi Imballaggi" con "Quello che trovi ovunque" (3 righe grigie) e "Quello che nessuna lista ha" (3 fonti: permesso di ampliamento, albo del comune, 4 novembre; certificazione avviata, comunicato dell’azienda, 9 novembre; due posizioni aperte, pagina lavoro dell’azienda, 13 novembre; "esempio illustrativo") → schermata "Tre giorni dopo" → chat (tu: "No, ho letto quello che avete pubblicato."; cliente: "Capisco. Sì, è un tema che stiamo guardando."; tu: "E quando partirà?"; cliente: "Da gennaio. Se vuoi ne parliamo.") → "Stessa azienda. / Cambia cosa sai prima di scrivere." → card finale.
 
+## Dal piano editoriale (PDF 23/11/2026)
+- Fasi: 1-4 il vuoto (far sentire cosa manca, non spiegare il prodotto, chiudere con una domanda); 5-8 cosa si legge e cosa cambia; 9-12 approfondimenti; 13-16 dal caso all'abitudine.
+- Ogni informazione mostrata ha fonte e data. La persona sbaglia per mancanza di informazione, mai di mestiere. Ogni apertura diversa. Si dice "noi" o "i nostri sistemi". Le esigenze sono ipotesi da verificare, mai intenzioni certe.
+- La frase "Il vantaggio non è scrivere prima. È scrivere sapendo." compare la prima volta nel video 8.
+- Dinamicità (decisione di Davis, 29/11): viene dal cambio di schermate (una ogni 2,5-3,5 s), non dalla velocità del testo.
+- Il PDF e' superato su voce, sottotitoli e durate: vale questo file.
+
 ## Da fare, in ordine
 1. Video 2: equilibrare l'uso dello spazio nella chat. Nella prima scena il messaggio sta in alto e resta un vuoto grande sopra la barra di scrittura: ricentrare verticalmente il blocco messaggio, chip e risposta. Proponi 3 varianti dello stesso fotogramma in un'unica striscia (`shot`) e fai scegliere a Davis prima del render.
 2. Verificare che "Aldrovi Imballaggi" non sia un nome reale. Le fonti del permesso e della certificazione sono inventate: confermare con Davis (un avvio pratica di certificazione di rado e' pubblico, ora e' attribuito a un comunicato aziendale).
 3. Il video 2 dura 55 s, sopra i 25-35 s inizialmente fissati: chiedere a Davis dove tagliare (righe grigie della scheda, conversazione finale).
 4. Testo LinkedIn del video 2 (stile 4 righe, senza "Se ti interessa", l'invito sta nel post). Poi aggiornare il piano editoriale (md, Docs, Slides, PDF) al video 1 definitivo e al video 2.
-5. Video 3 e successivi: partire da una copia di `video2/` (la chat e i componenti sono riutilizzabili), una cartella nuova per ogni video.
+5. Testi video 3 e 4 in `testi/video3_video4.md` (bozza 2): da approvare. Video 3 e successivi: partire da una copia di `video2/` (la chat e i componenti sono riutilizzabili), una cartella nuova per ogni video.
 
 ## Errori da non ripetere
 - Non riempire il primo secondo: una sola idea per schermata.
