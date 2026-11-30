@@ -32,7 +32,7 @@ ev+=[(24.0,rise,-17,{'fade_in':.1,'duck':False}),(25.2,wh,-12,N),(25.55,hit,-9,N
 # 10 due pile
 ev+=[(27.6,sw,-14,N),(28.0,sw,-15,N),(28.0,hit,-12,N),(28.4,tick,-18,N)]
 # 11 domanda scritta a macchina
-ev+=[(29.4,sw,-13,N),(30.2,pop,-18,N),(30.35,keys,-13,{'trim':(0,1.5),'fade_out':.25,'duck':False})]
+ev+=[(30.35,keys,-13,{'trim':(0,1.5),'fade_out':.25,'duck':False})]
 # 12 card finale
 ev+=[(32.4,rise,-16,N),(33.0,hit,-9,N),(33.0,shim,-10,{'reverb':.15,'duck':False}),(33.4,chime,-16,{'trim':(0,1.6),'fade_out':.6,'duck':False}),(34.1,tick,-18,N)]
 mix(ev,total=36.4,out='build/sfx.wav',voice=[])
