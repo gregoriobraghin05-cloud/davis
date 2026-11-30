@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:"Inter";src:url("../assets/fonts/Inter-Regular.otf");font-weight:400}@font-face{font-family:"Inter";src:url("../assets/fonts/Inter-SemiBold.otf");font-weight:600}@font-face{font-family:"Inter";src:url("../assets/fonts/Inter-Bold.otf");font-weight:700}@font-face{font-family:"Inter";src:url("../assets/fonts/Inter-ExtraBold.otf");font-weight:800}
+:root{--paper:#F4F5F3;--ink:#1E2321;--green:#0B3D33;--green2:#0F5143;--mint:#5FD0B4;--coral:#FF5A3C;--mut:#6B7370;--line:#E1E5E2;--grey:#D9DDDA}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden;font-family:"Inter",sans-serif;color:var(--ink)}
+#stage{position:absolute;left:0;top:0;width:1080px;height:1350px;overflow:hidden;background:var(--paper)}
+.abs{position:absolute}
+.L{position:absolute;left:0;top:0;width:1080px;height:1350px;opacity:0}
+.rules{position:absolute;left:0;top:0;width:1080px;height:1350px;background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 98px,var(--line) 98px,var(--line) 100px);background-position:0 50px}
+.rules.g{background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 98px,rgba(255,255,255,.07) 98px,rgba(255,255,255,.07) 100px)}
+
+/* schermata di blocco */
+#bigclk{left:0;top:300px;width:1080px;text-align:center;font-size:240px;font-weight:800;letter-spacing:-10px;line-height:1}
+#bigdate{left:0;top:570px;width:1080px;text-align:center;font-size:56px;font-weight:700;color:var(--mut)}
+#role{left:140px;top:760px;width:800px;text-align:center;font-size:46px;font-weight:700;line-height:1.25;padding:30px 40px;border:3px solid var(--ink);border-radius:30px;background:#fff}
+#role span{display:block;font-size:40px;font-weight:600;color:var(--mut);margin-top:6px}
+#bar{left:60px;top:56px;font-size:44px;font-weight:800;opacity:0;white-space:nowrap}
+#bar span{font-weight:600;color:var(--mut)}
+#lg{position:absolute;left:900px;top:36px;width:120px}
+
+/* notifiche */
+.nt{position:absolute;left:60px;top:560px;width:960px;padding:36px 48px 44px;background:#fff;border:3px solid var(--ink);border-radius:36px;opacity:0;box-shadow:0 14px 0 rgba(30,35,33,.06)}
+.nh{display:flex;align-items:center;gap:20px;font-size:32px;font-weight:700;color:var(--mut);margin-bottom:20px}
+.nh i{width:54px;height:54px;border-radius:50%;background:var(--grey);flex:none}
+.nh em{margin-left:auto;font-style:normal;font-weight:600}
+.nb{font-size:54px;font-weight:700;line-height:1.2;letter-spacing:-.5px}
+#nm{border:5px solid var(--mint);top:720px}
+#nm .nh i{background:var(--mint)}
+
+/* pila */
+#pile{left:0;top:0;width:1080px;height:1350px;opacity:0}
+.pc{position:absolute;left:150px;width:780px;height:230px;border-radius:32px;background:#E6E9E7;border:3px solid #C9CFCB}
+.pc b{position:absolute;left:44px;height:26px;border-radius:13px;background:#C9CFCB}
+#cnt{left:740px;top:300px;width:170px;height:170px;border-radius:50%;background:var(--ink);color:var(--paper);font-size:84px;font-weight:800;display:flex;align-items:center;justify-content:center;letter-spacing:-3px}
+#ptx{left:60px;top:720px;width:960px;font-size:72px;font-weight:800;letter-spacing:-2px;line-height:1.1;opacity:0}
+
+/* messaggio aperto */
+#op{left:60px;top:270px;width:960px;height:760px;background:#fff;border:5px solid var(--mint);border-radius:40px;padding:56px 60px;opacity:0;display:flex;flex-direction:column;justify-content:center}
+#op .nh{font-size:36px;margin-bottom:40px}
+#op .nh i{width:66px;height:66px;background:var(--mint)}
+#ob{font-size:68px;font-weight:800;line-height:1.18;letter-spacing:-1.5px}
+#src{border-radius:10px;padding:0 6px;margin:0 -6px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+
+/* due pile */
+.col{position:absolute;top:380px;width:450px;height:640px;opacity:0}
+#cA{left:60px}#cB{left:570px}
+.st{position:absolute;left:0;width:450px;height:470px;border-radius:36px}
+#cA .st{background:#E6E9E7;border:3px solid #C9CFCB}
+#cB .st{background:var(--green);border:5px solid var(--mint)}
+.cn{position:absolute;left:0;top:90px;width:450px;text-align:center;font-size:190px;font-weight:800;letter-spacing:-8px;line-height:1}
+#cA .cn{color:#9AA19D}#cB .cn{color:var(--mint)}
+.cl{position:absolute;left:0;top:330px;width:450px;text-align:center;font-size:48px;font-weight:800}
+#cA .cl{color:#7E8682}#cB .cl{color:var(--paper)}
+
+#ill{left:0;top:1262px;width:1080px;text-align:center;font-size:34px;font-weight:600;color:var(--mut)}
+
+/* domanda */
+#qq{left:60px;top:470px;width:960px;font-size:104px;font-weight:800;letter-spacing:-3.5px;line-height:1.1}
+#qq em{font-style:normal;color:var(--green2)}
+#qc{display:inline-block;width:10px;height:94px;background:var(--green);vertical-align:-10px;margin-left:6px}
+
+/* card finale */
+#sym{left:380px;top:262px;width:320px;height:320px;mix-blend-mode:screen;opacity:0}
+#e1,#e2{left:0;width:1080px;text-align:center;font-size:118px;font-weight:800;letter-spacing:-4px;line-height:1;opacity:0}
+#e1{top:642px;color:var(--paper)}#e2{top:774px;color:var(--mint)}
+#e3{left:0;top:972px;width:1080px;text-align:center;font-size:40px;font-weight:700;color:var(--paper);opacity:0}
+#e4{left:0;top:1038px;width:1080px;text-align:center;font-size:32px;font-weight:500;color:#BFE9DD;opacity:0}
+</style></head><body>
+<div id="stage">
+ <div class="L" id="LA" style="opacity:1"><div class="rules"></div>
+  <div id="bigclk" class="abs">9:00</div>
+  <div id="bigdate" class="abs">Martedì 1 dicembre</div>
+  <div id="role" class="abs">Responsabile acquisti<span>Lanfredi Serramenti</span></div>
+  <div id="bar" class="abs"><b id="bart">9:00</b> <span>· Martedì 1 dicembre</span></div>
+  <div class="nt" id="n0"><div class="nh"><i></i>Nuovo messaggio<em>9:01</em></div><div class="nb">Siamo leader nel settore, possiamo sentirci?</div></div>
+  <div class="nt" id="n1"><div class="nh"><i></i>Nuovo messaggio<em>9:03</em></div><div class="nb">Vorrei presentarvi la nostra azienda.</div></div>
+  <div class="nt" id="n2"><div class="nh"><i></i>Nuovo messaggio<em>9:06</em></div><div class="nb">Avete 10 minuti questa settimana?</div></div>
+  <div class="nt" id="n3"><div class="nh"><i></i>Nuovo messaggio<em>9:09</em></div><div class="nb">Soluzioni innovative per la vostra crescita.</div></div>
+  <div id="pile" class="abs">
+   <div class="pc" style="top:260px;transform:rotate(-3deg)"><b style="top:60px;width:300px"></b><b style="top:120px;width:560px"></b></div>
+   <div class="pc" style="top:290px;transform:rotate(2deg)"><b style="top:60px;width:260px"></b><b style="top:120px;width:600px"></b></div>
+   <div class="pc" style="top:320px;transform:rotate(-1deg)"><b style="top:60px;width:340px"></b><b style="top:120px;width:520px"></b></div>
+   <div class="pc" style="top:350px"><b style="top:60px;width:280px"></b><b style="top:120px;width:580px"></b></div>
+   <div id="cnt" class="abs">4</div>
+   <div id="ptx" class="abs">Da lunedì: 23 messaggi così.</div>
+  </div>
+  <div class="nt" id="nm"><div class="nh"><i></i>Nuovo messaggio<em>9:14</em></div><div class="nb">Ho letto del vostro capannone a Udine…</div></div>
+  <div id="op" class="abs"><div class="nh"><i></i>Messaggio<em>9:14</em></div>
+   <div id="ob"><span id="src">Albo del comune, 18&nbsp;novembre</span>: capannone nuovo a Udine. Chi seguirà la linea?</div></div>
+  <div class="col" id="cA"><div class="st" style="top:24px;transform:rotate(-3deg)"></div><div class="st" style="top:12px;transform:rotate(2deg)"></div><div class="st" style="top:0"></div><div class="cn">23</div><div class="cl">archiviati</div></div>
+  <div class="col" id="cB"><div class="st" style="top:0"></div><div class="cn">1</div><div class="cl">da rispondere</div></div>
+  <div id="ill" class="abs">esempio illustrativo</div>
+  <img id="lg" src="../assets/SIFT_simbolo_verde.png">
+ </div>
+ <div class="L" id="LQ"><div class="rules"></div><div id="qq" class="abs"></div></div>
+ <div class="L" id="LF" style="background:var(--green)"><div class="rules g"></div>
+  <img id="sym" class="abs" src="../assets/SIFT_simbolo_bianco_su_nero.png"><div id="e1" class="abs">TRA LE RIGHE,</div><div id="e2" class="abs">OLTRE LA LISTA.</div>
+  <div id="e3" class="abs">sifttechnology.com</div><div id="e4" class="abs">leggere un’azienda prima di parlarle</div></div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const ex=x=>{x=cl(x);return x>=1?1:1-Math.pow(2,-10*x)};
+const io=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const bk=x=>{x=cl(x);const c1=1.9,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+// tempi (s) dal testo bozza 3
+const T2=3.0,T3=5.7,T4=7.8,T5=9.9,T6=12.3,T7=14.4,T8=17.1,T9=21.3,T10=23.4,T11=26.1,END=29.5;
+const NA=[T2,T3,T4,T5], NB=[T3,T4,T5,T6];
+const CLK=[[0,'9:00'],[T2,'9:01'],[T3,'9:03'],[T4,'9:06'],[T5,'9:09'],[T6,'9:12'],[T7,'9:14']];
+const QS="Il tuo messaggio, in quale pila finisce?";
+window.setT=function(t){
+  window.__t=t;
+  // livelli con dissolvenza
+  $('LA').style.opacity=1-cl((t-T10)/.4);
+  $('LQ').style.opacity=cl((t-T10)/.4)*(1-cl((t-T11)/.4));
+  $('LF').style.opacity=cl((t-T11)/.4);
+  // 1: schermata di blocco, poi l'ora sale nella barra
+  const up=io((t-(T2-.45))/.45);
+  $('bigclk').style.opacity=(1-up)*cl(t/.3+.6); $('bigclk').style.transform=`translateY(${-up*220}px) scale(${1-.4*up})`;
+  $('bigdate').style.opacity=(1-up)*cl((t-.4)/.3); $('bigdate').style.transform=`translateY(${(1-ex((t-.4)/.5))*20-up*200}px)`;
+  $('role').style.opacity=(1-up)*cl((t-.9)/.3); $('role').style.transform=`translateY(${(1-ex((t-.9)/.5))*24-up*160}px)`;
+  $('bar').style.opacity=cl((t-(T2-.2))/.3);
+  let c='9:00'; CLK.forEach(([a,s])=>{if(t>=a)c=s}); $('bart').textContent=c;
+  // 2-5: notifiche generiche, arrivano dall'alto e vengono scartate a sinistra
+  NA.forEach((a,i)=>{ const e=$('n'+i); const p=bk((t-a)/.38); const q=io((t-NB[i])/.42);
+    e.style.opacity=cl((t-a)/.1)*(1-cl((t-NB[i]-.3)/.12));
+    e.style.transform=`translate(${-q*1150}px,${(1-p)*-110}px) rotate(${-q*7}deg)`; });
+  // 6: la pila e il contatore
+  const pv=cl((t-T6)/.25)*(t<T8?1:1-cl((t-T8)/.3));
+  $('pile').style.opacity=pv;
+  const mv=io((t-T7)/.5);
+  $('pile').style.transform=`translateY(${mv*20}px) scale(${1-.3*mv})`;
+  $('pile').style.transformOrigin='50% 20%';
+  const n=Math.round(4+19*io((t-(T6+.25))/.9)); $('cnt').textContent=t<T6+.25?4:n;
+  $('ptx').style.opacity=cl((t-(T6+.9))/.3)*(1-cl((t-T7)/.3)); $('ptx').style.transform=`translateY(${(1-ex((t-(T6+.9))/.5))*24}px)`;
+  // 7: la notifica diversa
+  { const e=$('nm'); const p=bk((t-T7)/.4); e.style.opacity=cl((t-T7)/.1)*(1-cl((t-T8)/.25));
+    e.style.transform=`translateY(${(1-p)*-110}px) scale(${1+.04*Math.sin(cl((t-(T7+.6))/.5)*Math.PI)})`; }
+  // 8: il messaggio si apre
+  { const p=bk((t-T8)/.4); const o=$('op'); const out=io((t-T9)/.45);
+    o.style.opacity=cl((t-T8)/.12)*(1-out);
+    o.style.transform=`translate(${out*250}px,${out*120}px) scale(${(.86+.14*p)*(1-.5*out)})`;
+    const h=ex((t-(T8+.9))/.4); $('src').style.background=`rgba(95,208,180,${.55*h})`; }
+  // 9: due pile
+  [['cA',T9+.15],['cB',T9+.55]].forEach(([id,a])=>{ const e=$(id); const p=bk((t-a)/.35); e.style.opacity=cl((t-a)/.08); e.style.transform=`scale(${.85+.15*p}) translateY(${(1-p)*30}px)`; });
+  $('ill').style.opacity=1;
+  // 10: la domanda scritta
+  const m=Math.floor(cl((t-(T10+.4))/1.5)*QS.length);
+  const done=t>T10+1.9; $('qq').innerHTML=QS.slice(0,m).replace('pila','<em>pila</em>')+((done&&Math.floor(t*2.4)%2===1)?'<span id="qc" style="opacity:0"></span>':'<span id="qc"></span>');
+  // 11: card finale
+  const F0=T11; const sy=bk((t-F0)/.45); $('sym').style.opacity=cl((t-F0)/.1); $('sym').style.transform=`scale(${.5+.5*sy})`;
+  const k1=bk((t-(F0+.4))/.25),k2=bk((t-(F0+1.1))/.25);
+  $('e1').style.opacity=cl((t-(F0+.4))/.06); $('e1').style.transform=`scale(${1.18-.18*k1})`;
+  $('e2').style.opacity=cl((t-(F0+1.1))/.06); $('e2').style.transform=`scale(${1.18-.18*k2})`;
+  $('e3').style.opacity=cl((t-(F0+2.0))/.4); $('e4').style.opacity=cl((t-(F0+2.6))/.4);
+};
+window.setT(0);
+</script></body></html>
