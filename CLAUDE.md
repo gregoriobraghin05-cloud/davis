@@ -44,7 +44,8 @@ Non puoi ascoltare l'audio: la sincronia degli effetti e' calcolata sui tempi di
 - La frase "Il vantaggio non è scrivere prima. È scrivere sapendo." compare la prima volta nel video 8.
 - Dinamicità (decisione di Davis, 29/11): viene dal cambio di schermate (una ogni 2,5-3,5 s), non dalla velocità del testo.
 - Il PDF e' superato su voce, sottotitoli e durate: vale questo file. Non aggiornare il PDF finche' Davis non lo chiede.
-- Fonti: autorizzazioni edilizie e offerte di lavoro sono coperte dal prodotto (confermato da Davis 30/11).
+- Fonti coperte dal prodotto (confermate da Davis 30/11): autorizzazioni edilizie (albo), offerte di lavoro, comunicati aziendali, flussi doganali, organigramma e ruoli chiave, nuovi mercati esteri, nuovi clienti/partner dichiarati, movimenti dei concorrenti, recensioni e reputazione. Difficolta' (procedure, cassa integrazione): in attesa di decisione. Altri segnali (visure, bilanci, marchi, brevetti, certificazioni, aiuti pubblici, gare, fiere, impianti energia) NON confermati: non usarli.
+- Persone: mostrare solo il ruolo, mai il nome (GDPR).
 - Video 3 e 4 sono rinforzo dei video 1-2 ma non devono sembrare ripetizione: punto di vista, apertura e dispositivi diversi (tabella in `testi/video3_video4.md`).
 
 ## Da fare, in ordine
