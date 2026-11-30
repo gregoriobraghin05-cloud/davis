@@ -17,14 +17,28 @@ Dinamicità = cambio di schermate (una ogni 2,5-3,5 s), sempre con 0,3 s a parol
 
 ---
 
-## Video 3: "Il costo di non sapere", visto da chi riceve (bozza 4)
+## Video 3: "Il costo di non sapere", visto da chi riceve (bozza 5, indicazioni di Davis 30/11)
 
-Concetto da far capire anche a chi apre il profilo per caso: **i messaggi ignorati parlano di chi scrive, quello che riceve risposta parla di chi legge.**
-Ogni schermata ha una composizione diversa (fondo scuro, pila che cresce, muro di notifiche, evidenziazioni corallo, apertura a tutto schermo, schermo diviso).
-"esempio illustrativo" in basso fino alla domanda.
+Concetto: i messaggi ignorati parlano di chi scrive; quello che riceve risposta parla di chi lo riceve.
 
 | # | t (s) | schermata | testo a schermo | parole | effetto |
 |---|---|---|---|---|---|
+| 1 | 0,0-3,0 | telefono, fondo scuro | "9:00" · "Martedì 1 dicembre" · "Il telefono di chi compra." | 8 | Giorno segnato |
+| 2 | 3,0-5,7 | arriva una notifica, viene toccata | "Siamo leader nel settore, possiamo sentirci?" | 6 | chat bubble + tiny |
+| 3 | 5,7-10,5 | si apre: "Messaggi, ultima settimana", le righe scorrono | 6 messaggi dal 23 novembre al 1 dicembre, tutti su di sé | | soft computer window |
+| 4 | 10,5-12,9 | zoom indietro sul muro | "23 in una settimana" | 4 | papers sucked + punch |
+| 5 | 12,9-15,9 | verde2 della palette, parole su di sé in corallo | "Parlano tutti di sé." | 4 | 17 mark x4 |
+| 6 | 15,9-18,3 | di nuovo il telefono, ora aggiornata | "11:42" · "Martedì 1 dicembre" · "Poi ne arriva uno diverso." | 8 | Giorno segnato |
+| 7 | 18,3-21,0 | notifica con bordo menta, toccata | "Ho letto del vostro capannone a Udine…" | 7 | chat bubble + tiny |
+| 8 | 21,0-25,2 | si apre, focus sul messaggio, la fonte si accende | "Albo del comune, 18 novembre: capannone nuovo a Udine. Chi seguirà la linea?" | 12 | soft computer window + mark |
+| 9 | 25,2-27,6 | verde a cerchio dalla fonte | "Questo parla di chi lo riceve." | 6 | 15 + punch |
+| 10 | 27,6-30,0 | schermo diviso | "23 archiviati" · "1 da rispondere" | 5 | tiny + punch |
+| 11 | 30,0-33,0 | fondo scuro, scritta a macchina | "Il tuo messaggio, in quale pila finisce?" | 7 | typing |
+| 12 | 33,0-36,4 | card finale | | | 19 + 18 glass |
+
+Durata ~36,4 s, 12 schermate. Date verificate: 23 nov lun, 24 mar, 25 mer, 27 ven, 30 lun, 1 dic mar.
+
+---|---|---|---|---|---|
 | 1 | 0,0-2,7 | fondo scuro, ora gigante | "9:00" · "Il telefono di chi compra." | 5 | Giorno segnato |
 | 2 | 2,7-5,1 | carta, prima notifica al centro | "Siamo leader nel settore, possiamo sentirci?" | 6 | chat bubble |
 | 3 | 5,1-7,2 | la seconda arriva sopra, la prima scende e sbiadisce | "Vorrei presentarvi la nostra azienda." | 5 | chat bubble |

@@ -7,55 +7,62 @@
 html,body{width:1080px;height:1350px;overflow:hidden;font-family:"Inter",sans-serif;color:var(--ink)}
 #stage{position:absolute;left:0;top:0;width:1080px;height:1350px;overflow:hidden;background:var(--paper)}
 .abs{position:absolute}
-.L{position:absolute;left:0;top:0;width:1080px;height:1350px;opacity:0}
+.L{position:absolute;left:0;top:0;width:1080px;height:1350px;opacity:0;overflow:hidden}
+.pp{background:var(--paper)}
 .rules{position:absolute;left:0;top:0;width:1080px;height:1350px;background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 98px,var(--line) 98px,var(--line) 100px);background-position:0 50px}
 .rules.g{background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 98px,rgba(255,255,255,.07) 98px,rgba(255,255,255,.07) 100px)}
 .ctr{left:0;width:1080px;text-align:center}
+.bar{position:absolute;left:60px;top:56px;font-size:44px;font-weight:800;white-space:nowrap}
+.bar span{font-weight:600;color:var(--mut)}
+.lg{position:absolute;left:900px;top:36px;width:120px}
 
-/* 1 */
-#h1{top:360px;font-size:270px;font-weight:800;letter-spacing:-12px;line-height:1;color:var(--paper)}
-#h2{top:700px;font-size:70px;font-weight:800;letter-spacing:-2px;color:var(--mint)}
-
-/* carta */
-#bar{left:60px;top:56px;font-size:44px;font-weight:800;white-space:nowrap}
-#bar span{font-weight:600;color:var(--mut)}
-#lg{position:absolute;left:900px;top:36px;width:120px}
-.nt{position:absolute;left:60px;top:0;width:960px;padding:30px 44px 36px;background:#fff;border:3px solid var(--ink);border-radius:34px;opacity:0;transform-origin:50% 0}
+/* telefono */
+#h1{top:230px;font-size:250px;font-weight:800;letter-spacing:-11px;line-height:1;color:var(--paper)}
+#hd{top:500px;font-size:56px;font-weight:700;color:rgba(244,245,243,.72)}
+#h2{top:600px;font-size:66px;font-weight:800;letter-spacing:-2px;color:var(--mint)}
+.nt{position:absolute;left:60px;width:960px;padding:30px 44px 36px;background:#fff;border:3px solid var(--ink);border-radius:34px;opacity:0}
 .nh{display:flex;align-items:center;gap:18px;font-size:32px;font-weight:700;color:var(--mut);margin-bottom:14px}
 .nh i{width:48px;height:48px;border-radius:50%;background:var(--grey);flex:none}
 .nh em{margin-left:auto;font-style:normal;font-weight:600}
 .nb{font-size:52px;font-weight:700;line-height:1.18;letter-spacing:-.5px}
-#stack{left:0;top:0;width:1080px;height:1350px;transform-origin:540px 675px}
+#nA,#nB{top:790px}
+#nB{border:5px solid var(--mint)}#nB .nh i{background:var(--mint)}
+
+/* messaggi della settimana */
+#ihd{position:absolute;left:0;top:0;width:1080px;height:300px;background:var(--paper);z-index:2}
+#ihd h1{position:absolute;left:60px;top:140px;font-size:76px;font-weight:800;letter-spacing:-2.5px}
+#ihd p{position:absolute;left:62px;top:232px;font-size:40px;font-weight:600;color:var(--mut)}
+#rows{position:absolute;left:60px;top:310px;width:960px}
+.rw{position:absolute;left:0;width:960px;height:210px;background:#fff;border:3px solid var(--ink);border-radius:28px;padding:24px 36px;opacity:0}
+.rw .nh{margin-bottom:8px}
+.rw .nb{font-size:46px}
+.rw.ph{background:#E6E9E7;border-color:#C9CFCB}
+.rw.ph b{position:absolute;left:36px;height:22px;border-radius:11px;background:#C9CFCB}
 
 /* muro */
-#wall{left:0;top:0;width:1080px;height:1350px;opacity:0}
-.mc{position:absolute;width:210px;height:150px;border-radius:22px;background:#E6E9E7;border:3px solid #C9CFCB}
+.mc{position:absolute;width:210px;height:150px;border-radius:22px;background:#E6E9E7;border:3px solid #C9CFCB;opacity:0}
 .mc b{position:absolute;left:22px;height:16px;border-radius:8px;background:#C9CFCB}
-#slot{border:4px dashed #B5BCB8;background:transparent}
-#mint{position:absolute;width:210px;height:150px;border-radius:22px;background:#fff;border:5px solid var(--mint);opacity:0}
-#mint b{position:absolute;left:22px;height:16px;border-radius:8px;background:var(--mint)}
-#cnt{left:290px;top:600px;width:500px;height:150px;border-radius:75px;background:var(--ink);color:var(--paper);font-size:76px;font-weight:800;display:flex;align-items:center;justify-content:center;letter-spacing:-2px;opacity:0}
-#dif{left:90px;top:1110px;width:900px;height:130px;border-radius:65px;background:var(--paper);border:4px solid var(--mint);font-size:60px;font-weight:800;letter-spacing:-1.5px;display:flex;align-items:center;justify-content:center;opacity:0}
+#cnt{left:190px;top:600px;width:700px;height:150px;border-radius:75px;background:var(--ink);color:var(--paper);font-size:72px;font-weight:800;display:flex;align-items:center;justify-content:center;letter-spacing:-2px;opacity:0}
+
+/* parlano di sé */
+#LV{background:var(--green2)}
+#d1{left:60px;top:150px;font-size:108px;font-weight:800;letter-spacing:-4px;line-height:1;color:var(--paper)}
+#d1 em{font-style:normal;color:var(--coral)}
+#dl{position:absolute;left:60px;top:440px;width:960px;display:flex;flex-direction:column;gap:26px}
+.dm{padding:28px 44px;border-radius:30px;background:rgba(255,255,255,.09);border:2px solid rgba(255,255,255,.14);font-size:48px;font-weight:700;line-height:1.2;color:rgba(244,245,243,.85);opacity:0}
+.dm s{text-decoration:none;border-radius:8px;padding:0 6px;margin:0 -6px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 
 /* messaggio aperto */
-#op{left:60px;top:260px;width:960px;height:740px;background:#fff;border:5px solid var(--mint);border-radius:40px;padding:56px 60px;opacity:0;display:flex;flex-direction:column;justify-content:center}
+#op{left:60px;top:250px;width:960px;height:760px;background:#fff;border:5px solid var(--mint);border-radius:40px;padding:56px 60px;display:flex;flex-direction:column;justify-content:center}
 #op .nh{font-size:36px;margin-bottom:40px}
 #op .nh i{width:64px;height:64px;background:var(--mint)}
 #ob{font-size:70px;font-weight:800;line-height:1.17;letter-spacing:-1.5px}
 #src{border-radius:10px;padding:0 6px;margin:0 -6px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 
-/* 7: parlano di sé */
-#d1{left:60px;top:150px;font-size:108px;font-weight:800;letter-spacing:-4px;line-height:1;color:var(--paper)}
-#d1 em{font-style:normal;color:var(--coral)}
-.dm{position:absolute;left:60px;width:960px;padding:30px 44px;border-radius:30px;background:#1A2420;font-size:48px;font-weight:700;line-height:1.2;color:rgba(244,245,243,.78);opacity:0}
-.dm s{text-decoration:none;border-radius:8px;padding:0 6px;margin:0 -6px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-
-/* 10 */
 #LG{background:var(--green)}
-#g1{top:520px;font-size:124px;font-weight:800;letter-spacing:-5px;line-height:1.08;color:var(--paper)}
+#g1{top:500px;font-size:112px;font-weight:800;letter-spacing:-4.5px;line-height:1.1;color:var(--paper)}
 #g1 em{font-style:normal;color:var(--mint)}
 
-/* 11 */
 #sA,#sB{position:absolute;top:0;width:540px;height:1350px}
 #sA{left:0;background:#E3E7E4}#sB{left:540px;background:var(--green)}
 .sn{position:absolute;left:0;top:430px;width:540px;text-align:center;font-size:260px;font-weight:800;letter-spacing:-12px;line-height:1}
@@ -63,46 +70,47 @@ html,body{width:1080px;height:1350px;overflow:hidden;font-family:"Inter",sans-se
 #sA .sn{color:#A3AAA6}#sA .sl{color:#7A827E}
 #sB .sn{color:var(--mint)}#sB .sl{color:var(--paper)}
 
-/* 12 */
 #qq{left:60px;top:480px;width:960px;font-size:104px;font-weight:800;letter-spacing:-3.5px;line-height:1.1;color:var(--paper)}
 #qq em{font-style:normal;color:var(--mint)}
 #qc{display:inline-block;width:10px;height:94px;background:var(--mint);vertical-align:-10px;margin-left:6px}
 
-/* card finale */
 #sym{left:380px;top:262px;width:320px;height:320px;mix-blend-mode:screen;opacity:0}
 #e1,#e2{left:0;width:1080px;text-align:center;font-size:118px;font-weight:800;letter-spacing:-4px;line-height:1;opacity:0}
 #e1{top:642px;color:var(--paper)}#e2{top:774px;color:var(--mint)}
 #e3{left:0;top:972px;width:1080px;text-align:center;font-size:40px;font-weight:700;color:var(--paper);opacity:0}
 #e4{left:0;top:1038px;width:1080px;text-align:center;font-size:32px;font-weight:500;color:#BFE9DD;opacity:0}
 
-#ill{left:0;top:1280px;width:1080px;text-align:center;font-size:32px;font-weight:600}
+#ill{left:0;top:1280px;width:1080px;text-align:center;font-size:32px;font-weight:600;z-index:20}
 </style></head><body>
 <div id="stage">
- <div class="L" id="LP" style="opacity:1"><div class="rules"></div>
-  <div id="bar" class="abs"><b id="bart">9:00</b> <span>· Martedì 1 dicembre</span></div>
-  <img id="lg" src="../assets/SIFT_simbolo_verde.png">
-  <div id="stack" class="abs">
-   <div class="nt" id="n0"><div class="nh"><i></i>Fornitore<em>9:01</em></div><div class="nb">Siamo leader nel settore, possiamo sentirci?</div></div>
-   <div class="nt" id="n1"><div class="nh"><i></i>Fornitore<em>9:03</em></div><div class="nb">Vorrei presentarvi la nostra azienda.</div></div>
-   <div class="nt" id="n2"><div class="nh"><i></i>Fornitore<em>9:06</em></div><div class="nb">Vi presento il nostro nuovo catalogo.</div></div>
-   <div class="nt" id="n3"><div class="nh"><i></i>Fornitore<em>9:09</em></div><div class="nb">Soluzioni innovative per la vostra crescita.</div></div>
-  </div>
-  <div id="wall" class="abs"></div>
-  <div id="cnt" class="abs">23 da lunedì</div>
-  <div id="dif" class="abs">Poi ne arriva uno diverso.</div>
-  <div id="op" class="abs"><div class="nh"><i></i>Fornitore<em>9:14</em></div>
-   <div id="ob"><span id="src">Albo del comune, 18&nbsp;novembre</span>: capannone nuovo a Udine. Chi seguirà la linea?</div></div>
- </div>
+ <!-- telefono (schermata di blocco) -->
  <div class="L" id="LH" style="background:var(--dark);opacity:1"><div class="rules g"></div>
-  <div id="h1" class="abs ctr">9:00</div><div id="h2" class="abs ctr">Il telefono di chi compra.</div></div>
- <div class="L" id="LD" style="background:var(--dark)"><div class="rules g"></div>
-  <div id="d1" class="abs">Parlano tutti<br><em>di sé.</em></div>
-  <div class="dm" id="m0" style="top:470px"><s>Siamo leader</s> nel settore, possiamo sentirci?</div>
-  <div class="dm" id="m1" style="top:660px">Vorrei presentarvi <s>la nostra azienda.</s></div>
-  <div class="dm" id="m2" style="top:790px">Vi presento <s>il nostro nuovo catalogo.</s></div>
-  <div class="dm" id="m3" style="top:920px"><s>Soluzioni innovative</s> per la vostra crescita.</div>
+  <div id="h1" class="abs ctr">9:00</div><div id="hd" class="abs ctr">Martedì 1 dicembre</div><div id="h2" class="abs ctr">Il telefono di chi compra.</div>
+  <div class="nt" id="nA"><div class="nh"><i></i>Fornitore<em>9:00</em></div><div class="nb">Siamo leader nel settore, possiamo sentirci?</div></div>
+  <div class="nt" id="nB"><div class="nh"><i></i>Fornitore<em>11:42</em></div><div class="nb">Ho letto del vostro capannone a Udine…</div></div>
  </div>
- <div class="L" id="LG"><div class="rules g"></div><div id="g1" class="abs ctr">Questo parla<br><em>di loro.</em></div></div>
+ <!-- messaggi della settimana -->
+ <div class="L pp" id="LI"><div class="rules"></div>
+  <div id="rows"></div>
+  <div id="ift" style="position:absolute;left:0;top:1240px;width:1080px;height:110px;background:var(--paper);z-index:2"></div><div id="ihd"><div class="bar"><b>9:00</b> <span>· Martedì 1 dicembre</span></div><img class="lg" src="../assets/SIFT_simbolo_verde.png"><h1>Messaggi</h1><p>ultima settimana</p></div>
+ </div>
+ <!-- muro -->
+ <div class="L pp" id="LW"><div class="rules"></div><div class="bar"><b>9:00</b> <span>· Martedì 1 dicembre</span></div><img class="lg" src="../assets/SIFT_simbolo_verde.png">
+  <div id="wall" class="abs" style="left:0;top:0;width:1080px;height:1350px"></div><div id="cnt" class="abs">23 in una settimana</div></div>
+ <!-- parlano di sé -->
+ <div class="L" id="LV"><div class="rules g"></div>
+  <div id="d1" class="abs">Parlano tutti<br><em>di sé.</em></div>
+  <div id="dl">
+   <div class="dm" id="m0"><s>Siamo leader</s> nel settore, possiamo sentirci?</div>
+   <div class="dm" id="m1"><s>Abbiamo 30 anni di esperienza</s> nel vostro mercato.</div>
+   <div class="dm" id="m2">Vi presento <s>il nostro nuovo catalogo.</s></div>
+   <div class="dm" id="m3">Vorrei presentarvi <s>la nostra azienda.</s></div>
+  </div></div>
+ <!-- messaggio aperto -->
+ <div class="L pp" id="LO"><div class="rules"></div><div class="bar"><b>11:42</b> <span>· Martedì 1 dicembre</span></div><img class="lg" src="../assets/SIFT_simbolo_verde.png">
+  <div id="op" class="abs"><div class="nh"><i></i>Fornitore<em>11:42</em></div>
+   <div id="ob"><span id="src">Albo del comune, 18&nbsp;novembre</span>: capannone nuovo a Udine. Chi seguirà la linea?</div></div></div>
+ <div class="L" id="LG"><div class="rules g"></div><div id="g1" class="abs ctr">Questo parla<br><em>di chi lo riceve.</em></div></div>
  <div class="L" id="LS"><div id="sA"><div class="sn">23</div><div class="sl">archiviati</div></div><div id="sB"><div class="sn">1</div><div class="sl">da rispondere</div></div></div>
  <div class="L" id="LQ" style="background:var(--dark)"><div class="rules g"></div><div id="qq" class="abs"></div></div>
  <div class="L" id="LF" style="background:var(--green)"><div class="rules g"></div>
@@ -116,75 +124,77 @@ const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
 const ex=x=>{x=cl(x);return x>=1?1:1-Math.pow(2,-10*x)};
 const io=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
 const bk=x=>{x=cl(x);const c1=1.9,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
-// tempi (testo bozza 4)
-const T2=2.7,T3=5.1,T4=7.2,T5=9.3,T6=11.7,T7=13.8,T8=16.5,T9=18.9,T10=23.1,T11=25.2,T12=27.6,T13=30.6,END=34.0;
-const NA=[T2,T3,T4,T5];
-const CLK=[[0,'9:00'],[T2,'9:01'],[T3,'9:03'],[T4,'9:06'],[T5,'9:09'],[T6,'9:12'],[T8,'9:14']];
+// tempi (testo bozza 5)
+const T2=3.0,TAP=5.3,T3=5.7,T4=10.5,T5=12.9,T6=15.9,T6B=18.3,TAP2=20.6,T7=21.0,T8=25.2,T9=27.6,T10=30.0,T11=33.0,END=36.4;
 const QS="Il tuo messaggio, in quale pila finisce?";
-const W=document.getElementById('wall'); const GX=75,GY=190,CW=210,CH=150,GAP=30,SLOT=14;
-const cells=[];
-for(let r=0;r<6;r++)for(let c=0;c<4;c++){ const k=r*4+c; const e=document.createElement('div'); e.className='mc'; if(k===SLOT)e.id='slot';
-  e.style.left=(GX+c*(CW+GAP))+'px'; e.style.top=(GY+r*(CH+GAP))+'px';
-  if(k!==SLOT) e.innerHTML=`<b style="top:34px;width:${80+(k*37)%70}px"></b><b style="top:70px;width:${130+(k*53)%40}px"></b><b style="top:100px;width:${90+(k*29)%60}px"></b>`;
+// righe della settimana
+const RW=[['Mar 1 dic','Siamo leader nel settore, possiamo sentirci?'],['Lun 30 nov','Abbiamo 30 anni di esperienza nel vostro mercato.'],
+['Ven 27 nov','Soluzioni innovative per la vostra crescita.'],['Mer 25 nov','Vi presento il nostro nuovo catalogo.'],
+['Mar 24 nov','Vorrei presentarvi la nostra azienda.'],['Lun 23 nov','Siamo partner di riferimento in Italia.']];
+const R=$('rows'); const rows=[];
+for(let i=0;i<10;i++){ const e=document.createElement('div'); e.className='rw'+(i>=RW.length?' ph':''); e.style.top=(i*232)+'px';
+  e.innerHTML=i<RW.length?`<div class="nh"><i></i>Fornitore<em>${RW[i][0]}</em></div><div class="nb">${RW[i][1]}</div>`:`<b style="top:40px;width:220px"></b><b style="top:100px;width:${520+(i*61)%200}px"></b><b style="top:150px;width:${380+(i*43)%200}px"></b>`;
+  R.appendChild(e); rows.push(e); }
+// muro: 23 tessere
+const W=$('wall'); const cells=[];
+for(let k=0;k<23;k++){ const r=Math.floor(k/4),c=k%4; const e=document.createElement('div'); e.className='mc';
+  e.style.left=(75+c*240)+'px'; e.style.top=(190+r*180)+'px';
+  e.innerHTML=`<b style="top:34px;width:${80+(k*37)%70}px"></b><b style="top:70px;width:${130+(k*53)%40}px"></b><b style="top:100px;width:${90+(k*29)%60}px"></b>`;
   W.appendChild(e); cells.push(e); }
-const mint=document.createElement('div'); mint.id='mint'; const sc=cells[SLOT]; mint.style.left=sc.style.left; mint.style.top=sc.style.top;
-mint.innerHTML='<b style="top:34px;width:90px"></b><b style="top:70px;width:150px"></b><b style="top:100px;width:110px"></b>'; W.appendChild(mint);
 const fade=(t,a,b)=>cl((t-a)/.35)*(1-cl((t-b)/.35));
+// clip che si apre dal rettangolo della notifica
+const openClip=(t,a)=>{ const p=io((t-a)/.5); const T=790*(1-p),B=(1350-1050)*(1-p),S=60*(1-p),Rr=34*(1-p); return `inset(${T}px ${S}px ${B}px ${S}px round ${Rr}px)`; };
 window.setT=function(t){
   window.__t=t;
-  $('LH').style.opacity=1-cl((t-(T2-.35))/.35);
-  $('LP').style.opacity=t<T10?1:1-cl((t-(T10+.5))/.2);
-  $('LD').style.opacity=fade(t,T7,T8);
-  $('LG').style.opacity=(t>=T10&&t<T11+.4)?1:0;
-  const rr=io((t-T10)/.6)*1500; $('LG').style.clipPath=`circle(${rr}px at 330px 560px)`;
-  $('LS').style.opacity=(t>=T11&&t<T12+.35)?1:0;
-  $('LQ').style.opacity=fade(t,T12,T13);
-  $('LF').style.opacity=cl((t-T13)/.4);
-  // 1
-  $('h1').style.transform=`scale(${1.08-.08*ex(t/.8)})`; $('h1').style.opacity=cl(t/.25+.5);
-  $('h2').style.opacity=cl((t-.6)/.3); $('h2').style.transform=`translateY(${(1-ex((t-.6)/.5))*24}px)`;
-  let c='9:00'; CLK.forEach(([a,s])=>{if(t>=a)c=s}); $('bart').textContent=c;
-  // 2-5: pila che cresce
-  let n=0; NA.forEach(a=>{ n+=io((t-a)/.45) });
-  const y0=560-(Math.max(n,1)-1)*137;
-  NA.forEach((a,i)=>{ const e=$('n'+i); let s=0; NA.forEach((b,j)=>{ if(j>i) s+=io((t-b)/.45) });
-    const p=bk((t-a)/.4);
-    e.style.opacity=cl((t-a)/.1)*(1-.55*cl(s));
-    e.style.transform=`translateY(${y0+s*274+(1-p)*-120}px) scale(${1-.04*cl(s)})`; });
-  // 6: muro
-  const z=io((t-T6)/.6);
-  $('stack').style.transform=`scale(${1-.7*z})`; $('stack').style.opacity=1-z;
-  $('wall').style.opacity=t<T6?0:(t<T9?1:1-cl((t-T9)/.35));
-  cells.forEach((e,k)=>{ const a=T6+.15+k*.025; const p=bk((t-a)/.3); e.style.opacity=cl((t-a)/.08)*(t>=T8?1-.65*cl((t-T8)/.4):1); e.style.transform=`scale(${.7+.3*p})`; });
-  const cp=bk((t-(T6+.6))/.35); $('cnt').style.opacity=cl((t-(T6+.6))/.08)*(1-cl((t-T7)/.25)); $('cnt').style.transform=`scale(${.8+.2*cp})`;
-  // 8
-  { const p=bk((t-(T8+.3))/.45); const g=cl((t-(T8+.3))/.1); const up=io((t-(T8+.9))/.5);
-    mint.style.opacity=g; mint.style.transform=`scale(${(.6+.4*p)*(1+.5*up)})`; mint.style.zIndex=5;
-    mint.style.boxShadow=`0 0 0 ${18*Math.sin(cl((t-(T8+.4))/.8)*Math.PI)}px rgba(95,208,180,.35)`; }
-  $('dif').style.opacity=cl((t-(T8+.9))/.3)*(1-cl((t-T9)/.25)); $('dif').style.transform=`translateY(${(1-ex((t-(T8+.9))/.5))*30}px)`;
-  // 9
-  { const p=bk((t-T9)/.45); const o=$('op'); o.style.opacity=cl((t-T9)/.12); o.style.transform=`scale(${.4+.6*p})`; o.style.transformOrigin='45% 45%';
-    const h=ex((t-(T9+1.0))/.4); $('src').style.background=`rgba(95,208,180,${.6*h})`; }
-  // 7
-  $('d1').style.opacity=cl((t-(T7+.2))/.3); $('d1').style.transform=`translateY(${(1-ex((t-(T7+.2))/.5))*24}px)`;
-  [0,1,2,3].forEach(i=>{ const a=T7+.15+i*.1; const e=$('m'+i); e.style.opacity=cl((t-a)/.2); e.style.transform=`translateY(${(1-ex((t-a)/.4))*20}px)`;
-    const h=ex((t-(T7+.8+i*.3))/.3); const s=e.querySelector('s'); s.style.background=`rgba(255,90,60,${.9*h})`; s.style.color=h>.4?'#fff':'inherit'; });
-  // 10
-  const gp=bk((t-(T10+.35))/.35); $('g1').style.opacity=cl((t-(T10+.35))/.08); $('g1').style.transform=`scale(${1.15-.15*gp})`;
-  // 11
-  const sa=ex((t-T11)/.45), sb=ex((t-(T11+.4))/.45);
+  // telefono: prima e seconda volta
+  const second=t>=T6-.4;
+  $('LH').style.opacity=t<T3+.5?1:(t<T6?cl((t-T6)/.35+1):(t<T7+.5?1:0));
+  $('h1').textContent=second?'11:42':'9:00';
+  $('h2').textContent=second?'Poi ne arriva uno diverso.':'Il telefono di chi compra.';
+  const b=second?T6:0;
+  $('h1').style.transform=`scale(${1.08-.08*ex((t-b)/.8)})`; $('h1').style.opacity=cl((t-b)/.25+.5);
+  $('hd').style.opacity=cl((t-b-.3)/.3); $('hd').style.transform=`translateY(${(1-ex((t-b-.3)/.5))*20}px)`;
+  $('h2').style.opacity=cl((t-b-.7)/.3); $('h2').style.transform=`translateY(${(1-ex((t-b-.7)/.5))*24}px)`;
+  [['nA',T2,TAP],['nB',T6B,TAP2]].forEach(([id,a,tp])=>{ const e=$(id); const p=bk((t-a)/.4); const tap=Math.sin(cl((t-tp)/.3)*Math.PI);
+    e.style.opacity=cl((t-a)/.1)*(id==='nA'&&second?0:1); e.style.transform=`translateY(${(1-p)*-110}px) scale(${1-.035*tap})`; });
+  // messaggi della settimana: si apre dalla notifica, le righe scorrono
+  $('LI').style.opacity=(t>=T3&&t<T4+.6)?1:0; $('LI').style.clipPath=openClip(t,T3);
+  rows.forEach((e,i)=>{ const a=T3+.35+i*.12; e.style.opacity=cl((t-a)/.2); e.style.transform=`translateY(${(1-ex((t-a)/.4))*30}px)`; });
+  const sc=io((t-(T3+1.9))/2.6)*760; const z=io((t-T4)/.6);
+  $('rows').style.transform=`translateY(${-sc}px) scale(${1-.6*z})`; $('rows').style.transformOrigin='480px 900px'; $('rows').style.opacity=1-z;
+  // muro
+  $('LW').style.opacity=t<T4?0:(t<T5?1:1-cl((t-T5)/.35));
+  cells.forEach((e,k)=>{ const a=T4+.2+k*.025; const p=bk((t-a)/.3); e.style.opacity=cl((t-a)/.08)*(1-.55*cl((t-(T4+.9))/.3)); e.style.transform=`scale(${.7+.3*p})`; });
+  const cp=bk((t-(T4+.9))/.35); $('cnt').style.opacity=cl((t-(T4+.9))/.08); $('cnt').style.transform=`scale(${.8+.2*cp})`;
+  // parlano di sé
+  $('LV').style.opacity=fade(t,T5,T6);
+  $('d1').style.opacity=cl((t-(T5+.2))/.3); $('d1').style.transform=`translateY(${(1-ex((t-(T5+.2))/.5))*24}px)`;
+  [0,1,2,3].forEach(i=>{ const a=T5+.3+i*.1; const e=$('m'+i); e.style.opacity=cl((t-a)/.2); e.style.transform=`translateY(${(1-ex((t-a)/.4))*20}px)`;
+    const h=ex((t-(T5+.9+i*.35))/.3); const s=e.querySelector('s'); s.style.background=`rgba(255,90,60,${.95*h})`; s.style.color=h>.4?'#fff':'inherit'; });
+  // messaggio aperto
+  $('LO').style.opacity=(t>=T7&&t<T8+.7)?1:0; $('LO').style.clipPath=openClip(t,T7);
+  $('src').style.background=`rgba(95,208,180,${.6*ex((t-(T7+1.0))/.4)})`;
+  // cerchio verde
+  $('LG').style.opacity=(t>=T8&&t<T9+.5)?1:0; $('LG').style.clipPath=`circle(${io((t-T8)/.6)*1500}px at 330px 560px)`;
+  const gp=bk((t-(T8+.35))/.35); $('g1').style.opacity=cl((t-(T8+.35))/.08); $('g1').style.transform=`scale(${1.15-.15*gp})`;
+  // pile
+  $('LS').style.opacity=(t>=T9&&t<T10+.35)?1:0;
+  const sa=ex((t-T9)/.45), sb=ex((t-(T9+.4))/.45);
   $('sA').style.transform=`translateX(${-(1-sa)*540}px)`; $('sB').style.transform=`translateX(${(1-sb)*540}px)`;
-  // 12
-  const m=Math.floor(cl((t-(T12+.35))/1.5)*QS.length); const done=t>T12+1.85;
+  // domanda
+  $('LQ').style.opacity=fade(t,T10,T11);
+  const m=Math.floor(cl((t-(T10+.35))/1.5)*QS.length); const done=t>T10+1.85;
   $('qq').innerHTML=QS.slice(0,m).replace('pila','<em>pila</em>')+((done&&Math.floor(t*2.4)%2===1)?'<span id="qc" style="opacity:0"></span>':'<span id="qc"></span>');
-  // 13
-  const F0=T13; const sy=bk((t-F0)/.45); $('sym').style.opacity=cl((t-F0)/.1); $('sym').style.transform=`scale(${.5+.5*sy})`;
+  // card finale
+  $('LF').style.opacity=cl((t-T11)/.4);
+  const F0=T11; const sy=bk((t-F0)/.45); $('sym').style.opacity=cl((t-F0)/.1); $('sym').style.transform=`scale(${.5+.5*sy})`;
   const k1=bk((t-(F0+.4))/.25),k2=bk((t-(F0+1.1))/.25);
   $('e1').style.opacity=cl((t-(F0+.4))/.06); $('e1').style.transform=`scale(${1.18-.18*k1})`;
   $('e2').style.opacity=cl((t-(F0+1.1))/.06); $('e2').style.transform=`scale(${1.18-.18*k2})`;
   $('e3').style.opacity=cl((t-(F0+2.0))/.4); $('e4').style.opacity=cl((t-(F0+2.6))/.4);
-  const dark=(t<T2-.2)||(t>=T7&&t<T8)||(t>=T10+.3&&t<T11);
-  const ill=$('ill'); ill.style.opacity=(t<T11+.1)?1:0; ill.style.color=dark?'rgba(244,245,243,.55)':(t>=T11?'rgba(30,35,33,.55)':'#6B7370');
+  // didascalia
+  const onDark=(t<T3+.3)||(t>=T5&&t<T7+.3)||(t>=T8+.3&&t<T9);
+  const ill=$('ill'); ill.style.opacity=t<T9?1:0; ill.style.color=onDark?'rgba(244,245,243,.55)':'#6B7370';
 };
 window.setT(0);
 </script></body></html>
