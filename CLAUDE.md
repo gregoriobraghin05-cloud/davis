@@ -43,14 +43,16 @@ Non puoi ascoltare l'audio: la sincronia degli effetti e' calcolata sui tempi di
 - Ogni informazione mostrata ha fonte e data. La persona sbaglia per mancanza di informazione, mai di mestiere. Ogni apertura diversa. Si dice "noi" o "i nostri sistemi". Le esigenze sono ipotesi da verificare, mai intenzioni certe.
 - La frase "Il vantaggio non è scrivere prima. È scrivere sapendo." compare la prima volta nel video 8.
 - Dinamicità (decisione di Davis, 29/11): viene dal cambio di schermate (una ogni 2,5-3,5 s), non dalla velocità del testo.
-- Il PDF e' superato su voce, sottotitoli e durate: vale questo file.
+- Il PDF e' superato su voce, sottotitoli e durate: vale questo file. Non aggiornare il PDF finche' Davis non lo chiede.
+- Fonti: autorizzazioni edilizie e offerte di lavoro sono coperte dal prodotto (confermato da Davis 30/11).
+- Video 3 e 4 sono rinforzo dei video 1-2 ma non devono sembrare ripetizione: punto di vista, apertura e dispositivi diversi (tabella in `testi/video3_video4.md`).
 
 ## Da fare, in ordine
 1. Video 2: equilibrare l'uso dello spazio nella chat. Nella prima scena il messaggio sta in alto e resta un vuoto grande sopra la barra di scrittura: ricentrare verticalmente il blocco messaggio, chip e risposta. Proponi 3 varianti dello stesso fotogramma in un'unica striscia (`shot`) e fai scegliere a Davis prima del render.
 2. Verificare che "Aldrovi Imballaggi" non sia un nome reale. Le fonti del permesso e della certificazione sono inventate: confermare con Davis (un avvio pratica di certificazione di rado e' pubblico, ora e' attribuito a un comunicato aziendale).
 3. Il video 2 dura 55 s, sopra i 25-35 s inizialmente fissati: chiedere a Davis dove tagliare (righe grigie della scheda, conversazione finale).
 4. Testo LinkedIn del video 2 (stile 4 righe, senza "Se ti interessa", l'invito sta nel post). Poi aggiornare il piano editoriale (md, Docs, Slides, PDF) al video 1 definitivo e al video 2.
-5. Testi video 3 e 4 in `testi/video3_video4.md` (bozza 2): da approvare. Video 3 e successivi: partire da una copia di `video2/` (la chat e i componenti sono riutilizzabili), una cartella nuova per ogni video.
+5. Testi video 3 e 4 in `testi/video3_video4.md` (bozza 3): da approvare. Video 3 e successivi: partire da una copia di `video2/` (la chat e i componenti sono riutilizzabili), una cartella nuova per ogni video.
 
 ## Errori da non ripetere
 - Non riempire il primo secondo: una sola idea per schermata.

@@ -1,66 +1,67 @@
-# Testi video 3 e video 4 (bozza 2, allineata al piano editoriale)
+# Testi video 3 e video 4 (bozza 3)
 
-Principio approvato da Davis: la dinamicità viene dal **cambio di schermate**, non dalla velocità con cui scorre il testo.
-Ogni schermata rispetta 0,3 s a parola + 0,6 s. Obiettivo: una schermata ogni 2,5-3,5 s (nei video 1 e 2 erano 5-7 s).
+Decisioni di Davis (30/11): le fonti (autorizzazioni edilizie, offerte di lavoro) sono coperte dal prodotto. I video 3 e 4 sono un **rinforzo** dei video 1 e 2, ma **non devono sembrare una ripetizione**. Il piano editoriale per ora non si aggiorna.
 
-Vincoli dal piano editoriale (PDF del 23/11/2026) applicati qui:
-- Fase 1, "Il vuoto": far sentire cosa manca. Il video non spiega il prodotto (niente ARGUS/LYNX a schermo).
-- Invito della fase 1: **chiudere con una domanda** a cui rispondere, poi la card.
-- Regola 04: **ogni informazione mostrata ha fonte e data**.
-- Regola 02: la persona sbaglia per mancanza di informazione, mai di mestiere.
-- Regola 07: ogni apertura diversa dalle altre (video 1: domanda gigante; video 2: pagina titolo).
-- La frase "Il vantaggio non è scrivere prima. È scrivere sapendo." compare la prima volta nel **video 8**: non va nei video 3 e 4.
-- Niente intenzioni date per certe: quello che si deduce è un'**ipotesi da verificare**.
+Dinamicità = cambio di schermate (una ogni 2,5-3,5 s), sempre con 0,3 s a parola + 0,6 s.
+
+## Come si evita la ripetizione
+
+| | video 1 | video 2 | video 3 | video 4 |
+|---|---|---|---|---|
+| punto di vista | chi vende, in riunione | chi vende, in chat | **chi riceve** i messaggi | **chi guarda**, che gioca |
+| apertura | domanda gigante | pagina titolo | telefono di chi compra, notifiche | tre carte coperte |
+| dispositivo | lista, ARGUS, LYNX | scheda con 3 fonti, chat | notifiche che si scartano, due pile | indovinello, conto alla rovescia |
+| finale prima della card | domanda | conversazione riuscita | domanda | domanda |
+| cosa NON usa | | | scheda azienda, ARGUS/LYNX, risposta del cliente | chat, scheda, ARGUS/LYNX |
+| idea nuova | il vuoto | la fonte apre la conversazione | il messaggio generico si perde nel mucchio | lettura = ipotesi da verificare, anche il mercato conta |
 
 ---
 
-## Video 3: "Il costo di non sapere"
+## Video 3: "Il costo di non sapere", visto da chi riceve
 
-Piano: "Messaggi e notifiche su una linea del tempo: il messaggio uguale per tutti viene ignorato."
-Apertura: una sola bolla che si moltiplica (diversa da video 1 e 2). Una linea del tempo Lun-Ven corre in alto dalla schermata 3 alla 6.
+Il costo si vede senza accusare chi guarda: i messaggi generici sono "di altri", chi guarda si chiede dove finisce il suo.
+"esempio illustrativo" in basso dalla prima schermata. Transizioni: dissolvenze, niente wipe verde (lo riserviamo ai video 1-2 e 8).
 
 | # | t (s) | schermata | testo a schermo | parole | effetto |
 |---|---|---|---|---|---|
-| 1 | 0,0-3,0 | chip "Lun 30 novembre", una bolla verde al centro | "Buongiorno, siamo leader nel settore. Possiamo sentirci?" | 8 | chat bubble |
-| 2 | 3,0-5,4 | la bolla si moltiplica in una griglia di 40 bolline | "Uguale. A 40 aziende." | 4 | 11 tiny a raffica |
-| 3 | 5,4-7,2 | linea del tempo su "Mar", contatore che sale | "Visualizzati: 31" | 2 | 11 tiny |
-| 4 | 7,2-9,0 | "Mer", contatore fermo | "Risposte: 0" | 2 | 12 punch |
-| 5 | 9,0-11,4 | "Gio", una notifica bianca arriva | "Non ci interessa, grazie." | 4 | chat bubble |
-| 6 | 11,4-14,4 | "Ven", riepilogo | "Una settimana. 40 messaggi. Una risposta: un no." | 8 | 13 sale |
-| 7 | 14,4-17,7 | wipe verde | "Il messaggio non era sbagliato. Era uguale per tutti." | 9 | 15 wipe |
-| 8 | 17,7-21,0 | zoom su una delle 40 bolline: scheda "Lanfredi Serramenti", una riga che si accende | "Nuovo capannone a Udine" · "albo del comune · 18 novembre" | 8 | 17 mark |
-| 9 | 21,0-24,9 | stessa scheda, sopra la riga | "Lo sapevi? No. Ed era pubblico da 12 giorni." | 9 | 12 punch |
-| 10 | 24,9-28,8 | pagina carta | "Delle ultime 40 aziende a cui hai scritto, quante conoscevi davvero?" | 11 | typing |
-| 11 | 28,8-32,0 | card finale | "TRA LE RIGHE, OLTRE LA LISTA." + sito | | 19 + 18 glass |
+| 1 | 0,0-3,0 | schermata di blocco: ora "9:00", sotto il ruolo | "Martedì 1 dicembre" · "Responsabile acquisti, Lanfredi Serramenti" | 7 | Giorno segnato |
+| 2 | 3,0-5,7 | arriva una notifica | "Siamo leader nel settore, possiamo sentirci?" | 6 | chat bubble |
+| 3 | 5,7-7,8 | scartata a sinistra, ne arriva un'altra | "Vorrei presentarvi la nostra azienda." | 5 | 11 tiny + chat bubble |
+| 4 | 7,8-9,9 | idem | "Avete 10 minuti questa settimana?" | 5 | 11 tiny + chat bubble |
+| 5 | 9,9-12,3 | idem | "Soluzioni innovative per la vostra crescita." | 6 | 11 tiny + chat bubble |
+| 6 | 12,3-14,4 | le notifiche scartate si impilano in grigio, contatore | "Da lunedì: 23 messaggi così." | 5 | papers sucked |
+| 7 | 14,4-17,1 | arriva una notifica diversa, bordo menta | "Ho letto del vostro capannone a Udine…" | 7 | chat bubble + 17 mark |
+| 8 | 17,1-21,3 | la notifica si apre a tutto schermo | "Albo del comune, 18 novembre: capannone nuovo a Udine. Chi seguirà la linea?" | 12 | soft computer window |
+| 9 | 21,3-23,4 | due pile: grigia "Archiviati", menta "Da rispondere" | "23 archiviati. 1 da rispondere." | 5 | 12 punch |
+| 10 | 23,4-26,1 | pagina carta | "Il tuo messaggio, in quale pila finisce?" | 7 | typing |
+| 11 | 26,1-29,5 | card finale | "TRA LE RIGHE, OLTRE LA LISTA." + sito | | 19 + 18 glass |
 
-Durata ~32 s, 11 schermate. "esempio illustrativo" dalla schermata 8.
-Date: 30 novembre 2026 lunedì, 1 dicembre martedì, 2 mercoledì, 3 giovedì, 4 venerdì (verificato). Dal 18 novembre al 30 novembre: 12 giorni.
+Durata ~29,5 s, 11 schermate.
+Date: 1 dicembre 2026 è martedì (verificato). La fonte nel messaggio ha data (regola 04).
 
 ---
 
 ## Video 4: "Cosa sai davvero di chi stai per scrivere?"
 
-Piano: "Tre verifiche su un'azienda: sede, servizio nuovo, cambiamenti nel mercato."
-Formato gioco: chi guarda prova a indovinare. Apertura: una riga di lista grigia, da sola.
+Chi guarda partecipa. Le tre verifiche del piano: sede, servizio, mercato. Il mercato è un tipo di informazione che i video 1 e 2 non hanno mai mostrato.
+"esempio illustrativo" dalla schermata 1.
 
 | # | t (s) | schermata | testo a schermo | parole | effetto |
 |---|---|---|---|---|---|
-| 1 | 0,0-2,7 | riga di lista grigia al centro | "Brollo Arredi · Arredamento · Treviso" · sopra: "Questo è quello che sai." | 9 | 11 tiny |
-| 2 | 2,7-4,8 | tre carte coperte: SEDE, SERVIZIO, MERCATO | "Cosa sta facendo? 3 indizi." | 5 | card flip x3 leggero |
-| 3 | 4,8-8,1 | carta SEDE si gira | "Nuovo showroom a Monaco" · "comunicato dell'azienda · 12 novembre" | 9 | card flip |
-| 4 | 8,1-11,7 | carta SERVIZIO | "Progetti su misura per hotel" · "pagina servizi del sito · 20 novembre" | 10 | card flip |
-| 5 | 11,7-15,3 | carta MERCATO | "Baviera: più ristrutturazioni di hotel" · "rapporto di settore · ottobre" | 9 | card flip |
-| 6 | 15,3-16,8 | conto alla rovescia 3, 2, 1 | numeri grandi | | 11 tiny x3 |
-| 7 | 16,8-20,7 | chip "IPOTESI", testo grande menta su verde | "Punta agli hotel in Germania." · "da verificare con il cliente" | 10 | 12 punch + 17 mark |
-| 8 | 20,7-23,1 | le carte si risucchiano nella riga grigia | "Nella lista restava solo questo." | 5 | papers sucked |
-| 9 | 23,1-26,4 | pagina carta | "Della prossima azienda a cui scrivi, cosa sai davvero?" | 9 | typing |
-| 10 | 26,4-29,8 | card finale | | | 19 + 18 glass |
+| 1 | 0,0-2,7 | tre carte coperte: SEDE, SERVIZIO, MERCATO; chip piccolo "Brollo Arredi · Treviso" | "Indovina cosa sta facendo." | 4 + chip | 11 tiny |
+| 2 | 2,7-6,0 | carta SEDE si gira | "Nuovo showroom a Monaco" · "comunicato dell'azienda · 12 novembre" | 9 | card flip |
+| 3 | 6,0-9,6 | carta SERVIZIO | "Progetti su misura per hotel" · "pagina servizi del sito · 20 novembre" | 10 | card flip |
+| 4 | 9,6-12,9 | carta MERCATO | "Baviera: più ristrutturazioni di hotel" · "rapporto di settore · ottobre" | 9 | card flip |
+| 5 | 12,9-15,0 | le tre carte affiancate, piccolo conto 3, 2, 1 | "Tu cosa dici?" | 3 | 11 tiny x3 |
+| 6 | 15,0-18,9 | chip "IPOTESI", testo grande menta su verde | "Punta agli hotel in Germania." · "da verificare con il cliente" | 10 | 12 punch + 17 mark |
+| 7 | 18,9-21,3 | le carte si richiudono in una riga grigia di lista | "Nella lista c'era solo: arredamento, Treviso." | 6 | papers sucked |
+| 8 | 21,3-24,6 | pagina carta | "Della prossima azienda a cui scrivi, cosa sai davvero?" | 9 | typing |
+| 9 | 24,6-28,0 | card finale | | | 19 + 18 glass |
 
-Durata ~30 s, 10 schermate. "esempio illustrativo" dalla schermata 3.
+Durata ~28 s, 9 schermate.
 
 ---
 
 ## Punti aperti
-- Nomi inventati "Lanfredi Serramenti" e "Brollo Arredi": una ricerca web non trova aziende con questi nomi, ma non è una verifica sul registro imprese.
-- Video 3 usa un'autorizzazione edilizia (albo del comune): il piano tiene ancora aperto "verificare che le fonti coprano autorizzazioni edilizie". Se non è confermato, sostituire con un comunicato dell’azienda (anche le offerte di lavoro sono ancora da verificare).
-- Il piano per il video 4 dice "azienda reale", in contrasto con la regola 03. Qui è inventata.
+- "Lanfredi Serramenti" e "Brollo Arredi": nessuna azienda trovata con ricerca web; registro imprese non consultato.
+- Video 3: la schermata di blocco non deve somigliare a iOS o Android (niente marchi né interfacce riconoscibili): stile SIFT, carta e righe.
