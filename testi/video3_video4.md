@@ -26,7 +26,7 @@ Canale: email (mittenti con nome e azienda inventati). Concetto: i messaggi igno
 | 1 | 0,0-3,0 | telefono, fondo scuro | "9:00" · "Martedì 1 dicembre" · "La posta di un responsabile acquisti." | 9 | Giorno segnato |
 | 2 | 3,0-5,7 | arriva una email, viene toccata | Marco Ferrante · Bralvio Servizi: "Riduciamo i costi di manutenzione fino al 20%" | 8 | chat bubble + tiny |
 | 3 | 5,7-9,9 | si apre "Posta in arrivo, ultima settimana", le righe scorrono | 6 email dal 23 nov al 1 dic (vedi sotto) | | soft computer window |
-| 4 | 9,9-12,3 | zoom indietro sul muro | "23 in una settimana" | 4 | papers sucked + punch |
+| 4 | 9,9-12,3 | numero grande che conta, a destra la pila di 23 email che cresce dal basso | "23" · "email così in una settimana" | 6 | papers sucked + punch |
 | 5 | 12,3-15,3 | verde2, parole su di sé in corallo | "Parlano tutti di sé." | 4 | 17 mark x4 |
 | 6 | 15,3-17,7 | di nuovo il telefono | "11:42" · "Martedì 1 dicembre" · "Poi ne arriva uno diverso." | 8 | Giorno segnato |
 | 7 | 17,7-20,4 | email con bordo menta, toccata | Davide Ricci · Lumetra Tecnica: "Il vostro nuovo capannone di Udine" | 6 | chat bubble + tiny |
