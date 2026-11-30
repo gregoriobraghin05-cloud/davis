@@ -21,11 +21,13 @@ html,body{width:1080px;height:1350px;overflow:hidden;font-family:"Inter",sans-se
 #hd{top:500px;font-size:56px;font-weight:700;color:rgba(244,245,243,.72)}
 #h2{top:600px;font-size:66px;font-weight:800;letter-spacing:-2px;color:var(--mint)}
 .nt{position:absolute;left:60px;width:960px;padding:30px 44px 36px;background:#fff;border:3px solid var(--ink);border-radius:34px;opacity:0}
-.nh{display:flex;align-items:center;gap:18px;font-size:32px;font-weight:700;color:var(--mut);margin-bottom:14px}
+.nh{display:flex;align-items:center;gap:18px;font-size:38px;font-weight:700;color:var(--ink);margin-bottom:12px;white-space:nowrap}
+.nh span{font-weight:600;color:var(--mut)}
+.nh i{display:flex;align-items:center;justify-content:center;font-style:normal;font-size:24px;font-weight:800;color:var(--mut)}
 .nh i{width:48px;height:48px;border-radius:50%;background:var(--grey);flex:none}
-.nh em{margin-left:auto;font-style:normal;font-weight:600}
+.nh em{margin-left:auto;font-style:normal;font-weight:600;font-size:30px;color:var(--mut)}
 .nb{font-size:52px;font-weight:700;line-height:1.18;letter-spacing:-.5px}
-#nA,#nB{top:790px}
+#nA,#nB{top:830px}
 #nB{border:5px solid var(--mint)}#nB .nh i{background:var(--mint)}
 
 /* messaggi della settimana */
@@ -56,7 +58,7 @@ html,body{width:1080px;height:1350px;overflow:hidden;font-family:"Inter",sans-se
 #op{left:60px;top:250px;width:960px;height:760px;background:#fff;border:5px solid var(--mint);border-radius:40px;padding:56px 60px;display:flex;flex-direction:column;justify-content:center}
 #op .nh{font-size:36px;margin-bottom:40px}
 #op .nh i{width:64px;height:64px;background:var(--mint)}
-#ob{font-size:70px;font-weight:800;line-height:1.17;letter-spacing:-1.5px}
+#ob{font-size:64px;font-weight:800;line-height:1.17;letter-spacing:-1.5px}
 #you{border-radius:10px;padding:0 6px;margin:0 -6px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 #src{align-self:flex-start;margin-top:40px;padding:10px 28px;border:4px solid var(--mint);border-radius:30px;font-size:40px;font-weight:700;color:var(--green2);opacity:0}
 .tap{position:absolute;left:480px;top:860px;width:120px;height:120px;border-radius:50%;background:rgba(95,208,180,.45);border:4px solid var(--mint);opacity:0;z-index:6}
@@ -87,15 +89,15 @@ html,body{width:1080px;height:1350px;overflow:hidden;font-family:"Inter",sans-se
 <div id="stage">
  <!-- telefono (schermata di blocco) -->
  <div class="L" id="LH" style="background:var(--dark);opacity:1"><div class="rules g"></div>
-  <div id="h1" class="abs ctr">9:00</div><div id="hd" class="abs ctr">Martedì 1 dicembre</div><div id="h2" class="abs ctr">Il telefono di chi compra.</div>
+  <div id="h1" class="abs ctr">9:00</div><div id="hd" class="abs ctr">Martedì 1 dicembre</div><div id="h2" class="abs ctr">La posta di un responsabile acquisti.</div>
   <div class="tap" id="tA"></div><div class="tap" id="tB"></div>
-  <div class="nt" id="nA"><div class="nh"><i></i>Fornitore<em>9:00</em></div><div class="nb">Siamo leader nel settore, possiamo sentirci?</div></div>
-  <div class="nt" id="nB"><div class="nh"><i></i>Fornitore<em>11:42</em></div><div class="nb">Ho visto il vostro nuovo capannone a Udine…</div></div>
+  <div class="nt" id="nA"><div class="nh"><i>MF</i>Marco Ferrante <span>· Bralvio Servizi</span><em>9:00</em></div><div class="nb">Riduciamo i costi di manutenzione fino al 20%</div></div>
+  <div class="nt" id="nB"><div class="nh"><i>DR</i>Davide Ricci <span>· Lumetra Tecnica</span><em>11:42</em></div><div class="nb">Il vostro nuovo capannone di Udine</div></div>
  </div>
  <!-- messaggi della settimana -->
  <div class="L pp" id="LI"><div class="rules"></div>
   <div id="rows"></div>
-  <div id="ift" style="position:absolute;left:0;top:1240px;width:1080px;height:110px;background:var(--paper);z-index:2"></div><div id="ihd"><div class="bar"><b>9:00</b> <span>· Martedì 1 dicembre</span></div><img class="lg" src="../assets/SIFT_simbolo_verde.png"><h1>Messaggi</h1><p>ultima settimana</p></div>
+  <div id="ift" style="position:absolute;left:0;top:1240px;width:1080px;height:110px;background:var(--paper);z-index:2"></div><div id="ihd"><div class="bar"><b>9:00</b> <span>· Martedì 1 dicembre</span></div><img class="lg" src="../assets/SIFT_simbolo_verde.png"><h1>Posta in arrivo</h1><p>ultima settimana</p></div>
  </div>
  <!-- muro -->
  <div class="L pp" id="LW"><div class="rules"></div><div class="bar"><b>9:00</b> <span>· Martedì 1 dicembre</span></div><img class="lg" src="../assets/SIFT_simbolo_verde.png">
@@ -104,15 +106,15 @@ html,body{width:1080px;height:1350px;overflow:hidden;font-family:"Inter",sans-se
  <div class="L" id="LV"><div class="rules g"></div>
   <div id="d1" class="abs">Parlano tutti<br><em>di sé.</em></div>
   <div id="dl">
-   <div class="dm" id="m0"><s>Siamo leader</s> nel settore, possiamo sentirci?</div>
-   <div class="dm" id="m1"><s>Abbiamo 30 anni di esperienza</s> nel vostro mercato.</div>
-   <div class="dm" id="m2">Vi presento <s>il nostro nuovo catalogo.</s></div>
-   <div class="dm" id="m3">Vorrei presentarvi <s>la nostra azienda.</s></div>
+   <div class="dm" id="m0"><s>Riduciamo i costi</s> di manutenzione fino al 20%</div>
+   <div class="dm" id="m1"><s>30 anni al fianco delle PMI</s></div>
+   <div class="dm" id="m2"><s>Il nostro nuovo catalogo</s> 2027 è online</div>
+   <div class="dm" id="m3"><s>Partner di riferimento</s> per oltre 200 aziende</div>
   </div></div>
  <!-- messaggio aperto -->
  <div class="L pp" id="LO"><div class="rules"></div><div class="bar"><b>11:42</b> <span>· Martedì 1 dicembre</span></div><img class="lg" src="../assets/SIFT_simbolo_verde.png">
-  <div id="op" class="abs"><div class="nh"><i></i>Fornitore<em>11:42</em></div>
-   <div id="ob">Ho visto <span id="you">il vostro nuovo capannone a Udine</span>. Chi seguirà la linea?</div><div id="src">albo del comune · 18 novembre</div></div></div>
+  <div id="op" class="abs"><div class="nh"><i>DR</i>Davide Ricci <span>· Lumetra Tecnica</span><em>11:42</em></div>
+   <div id="ob">Per il <span id="you">vostro nuovo capannone di Udine</span>: avete già chi segue la manutenzione della linea?</div><div id="src">albo del comune · 18 novembre</div></div></div>
  <div class="L" id="LG"><div class="rules g"></div><div id="g1" class="abs ctr">Questo parla<br><em>di te.</em></div></div>
  <div class="L" id="LS"><div id="sA"><div class="sn">23</div><div class="sl">archiviati</div></div><div id="sB"><div class="sn">1</div><div class="sl">da rispondere</div></div></div>
  <div class="L" id="LQ" style="background:var(--dark)"><div class="rules g"></div><div id="qq" class="abs"></div></div>
@@ -131,12 +133,12 @@ const bk=x=>{x=cl(x);const c1=1.9,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.po
 const T2=3.0,TAP=5.3,T3=5.7,T4=9.9,T5=12.3,T6=15.3,T6B=17.7,TAP2=20.0,T7=20.4,T8=25.2,T9=27.6,T10=30.0,T11=33.0,END=36.4;
 const QS="Il tuo messaggio, in quale pila finisce?";
 // righe della settimana
-const RW=[['Mar 1 dic','Siamo leader nel settore, possiamo sentirci?'],['Lun 30 nov','Abbiamo 30 anni di esperienza nel vostro mercato.'],
-['Ven 27 nov','Soluzioni innovative per la vostra crescita.'],['Mer 25 nov','Vi presento il nostro nuovo catalogo.'],
-['Mar 24 nov','Vorrei presentarvi la nostra azienda.'],['Lun 23 nov','Siamo partner di riferimento in Italia.']];
+const RW=[['Mar 1 dic','Marco Ferrante','Bralvio Servizi','Riduciamo i costi di manutenzione fino al 20%'],['Lun 30 nov','Giulia Ravelli','Prismetra Industria','30 anni al fianco delle PMI'],
+['Ven 27 nov','Andrea Costi','Norvelt','Il nostro nuovo catalogo 2027 è online'],['Mer 25 nov','Elena Bassi','Selvanti Consulting','15 minuti per conoscerci?'],
+['Mar 24 nov','Luca Prati','Ferrovelo Impianti','Soluzioni su misura per la vostra produzione'],['Lun 23 nov','Sara Monti','Altheon Service','Partner di riferimento per oltre 200 aziende']];
 const R=$('rows'); const rows=[];
 for(let i=0;i<10;i++){ const e=document.createElement('div'); e.className='rw'+(i>=RW.length?' ph':''); e.style.top=(i*232)+'px';
-  e.innerHTML=i<RW.length?`<div class="nh"><i></i>Fornitore<em>${RW[i][0]}</em></div><div class="nb">${RW[i][1]}</div>`:`<b style="top:40px;width:220px"></b><b style="top:100px;width:${520+(i*61)%200}px"></b><b style="top:150px;width:${380+(i*43)%200}px"></b>`;
+  e.innerHTML=i<RW.length?`<div class="nh"><i>${RW[i][1].split(' ').map(w=>w[0]).join('')}</i>${RW[i][1]} <span>· ${RW[i][2]}</span><em>${RW[i][0]}</em></div><div class="nb">${RW[i][3]}</div>`:`<b style="top:40px;width:220px"></b><b style="top:100px;width:${520+(i*61)%200}px"></b><b style="top:150px;width:${380+(i*43)%200}px"></b>`;
   R.appendChild(e); rows.push(e); }
 // muro: 23 tessere
 const W=$('wall'); const cells=[];
@@ -146,14 +148,14 @@ for(let k=0;k<23;k++){ const r=Math.floor(k/4),c=k%4; const e=document.createEle
   W.appendChild(e); cells.push(e); }
 const fade=(t,a,b)=>cl((t-a)/.35)*(1-cl((t-b)/.35));
 // clip che si apre dal rettangolo della notifica
-const openClip=(t,a)=>{ const p=io((t-a)/.5); const T=790*(1-p),B=(1350-1050)*(1-p),S=60*(1-p),Rr=34*(1-p); return `inset(${T}px ${S}px ${B}px ${S}px round ${Rr}px)`; };
+const openClip=(t,a)=>{ const p=io((t-a)/.5); const T=830*(1-p),B=(1350-1050)*(1-p),S=60*(1-p),Rr=34*(1-p); return `inset(${T}px ${S}px ${B}px ${S}px round ${Rr}px)`; };
 window.setT=function(t){
   window.__t=t;
   // telefono: prima e seconda volta
   const second=t>=T6-.4;
   $('LH').style.opacity=t<T3+.5?1:(t<T6?cl((t-T6)/.35+1):(t<T7+.5?1:0));
   $('h1').textContent=second?'11:42':'9:00';
-  $('h2').textContent=second?'Poi ne arriva uno diverso.':'Il telefono di chi compra.';
+  $('h2').textContent=second?'Poi ne arriva uno diverso.':'La posta di un responsabile acquisti.';
   const b=second?T6:0;
   $('h1').style.transform=`scale(${1.08-.08*ex((t-b)/.8)})`; $('h1').style.opacity=cl((t-b)/.25+.5);
   $('hd').style.opacity=cl((t-b-.3)/.3); $('hd').style.transform=`translateY(${(1-ex((t-b-.3)/.5))*20}px)`;

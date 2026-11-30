@@ -17,13 +17,13 @@ Dinamicità = cambio di schermate (una ogni 2,5-3,5 s), sempre con 0,3 s a parol
 
 ---
 
-## Video 3: "Il costo di non sapere", visto da chi riceve (bozza 6, indicazioni di Davis 30/11)
+## Video 3: "Il costo di non sapere", visto da chi riceve (bozza 7, indicazioni di Davis 30/11)
 
-Concetto: i messaggi ignorati parlano di chi scrive (parole in corallo); quello che riceve risposta parla di chi lo riceve (parole in menta). Un cerchio menta mostra ogni tocco sulle notifiche.
+Canale: email (mittente con nome e azienda inventati, oggetto). Concetto: i messaggi ignorati parlano di chi scrive (parole in corallo); quello che riceve risposta parla di chi lo riceve (parole in menta). Un cerchio menta mostra ogni tocco sulle notifiche.
 
 | # | t (s) | schermata | testo a schermo | parole | effetto |
 |---|---|---|---|---|---|
-| 1 | 0,0-3,0 | telefono, fondo scuro | "9:00" · "Martedì 1 dicembre" · "Il telefono di chi compra." | 8 | Giorno segnato |
+| 1 | 0,0-3,0 | telefono, fondo scuro | "9:00" · "Martedì 1 dicembre" · "La posta di un responsabile acquisti." | 8 | Giorno segnato |
 | 2 | 3,0-5,7 | arriva una notifica, viene toccata | "Siamo leader nel settore, possiamo sentirci?" | 6 | chat bubble + tiny |
 | 3 | 5,7-9,9 | si apre: "Messaggi, ultima settimana", le righe scorrono | 6 messaggi dal 23 novembre al 1 dicembre, tutti su di sé | | soft computer window |
 | 4 | 9,9-12,3 | zoom indietro sul muro | "23 in una settimana" | 4 | papers sucked + punch |
@@ -39,7 +39,7 @@ Concetto: i messaggi ignorati parlano di chi scrive (parole in corallo); quello 
 Durata ~36,4 s, 12 schermate. Date verificate: 23 nov lun, 24 mar, 25 mer, 27 ven, 30 lun, 1 dic mar.
 
 ---|---|---|---|---|---|
-| 1 | 0,0-2,7 | fondo scuro, ora gigante | "9:00" · "Il telefono di chi compra." | 5 | Giorno segnato |
+| 1 | 0,0-2,7 | fondo scuro, ora gigante | "9:00" · "La posta di un responsabile acquisti." | 5 | Giorno segnato |
 | 2 | 2,7-5,1 | carta, prima notifica al centro | "Siamo leader nel settore, possiamo sentirci?" | 6 | chat bubble |
 | 3 | 5,1-7,2 | la seconda arriva sopra, la prima scende e sbiadisce | "Vorrei presentarvi la nostra azienda." | 5 | chat bubble |
 | 4 | 7,2-9,3 | la pila cresce | "Vi presento il nostro nuovo catalogo." | 6 | chat bubble |
