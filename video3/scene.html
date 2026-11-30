@@ -2,7 +2,7 @@
 <html lang="it"><head><meta charset="utf-8">
 <style>
 @font-face{font-family:"Inter";src:url("../assets/fonts/Inter-Regular.otf");font-weight:400}@font-face{font-family:"Inter";src:url("../assets/fonts/Inter-SemiBold.otf");font-weight:600}@font-face{font-family:"Inter";src:url("../assets/fonts/Inter-Bold.otf");font-weight:700}@font-face{font-family:"Inter";src:url("../assets/fonts/Inter-ExtraBold.otf");font-weight:800}
-:root{--paper:#F4F5F3;--ink:#1E2321;--green:#0B3D33;--green2:#0F5143;--mint:#5FD0B4;--coral:#FF5A3C;--mut:#6B7370;--line:#E1E5E2;--grey:#D9DDDA}
+:root{--paper:#F4F5F3;--ink:#1E2321;--dark:#101714;--green:#0B3D33;--green2:#0F5143;--mint:#5FD0B4;--coral:#FF5A3C;--mut:#6B7370;--line:#E1E5E2;--grey:#D9DDDA}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:1080px;height:1350px;overflow:hidden;font-family:"Inter",sans-serif;color:var(--ink)}
 #stage{position:absolute;left:0;top:0;width:1080px;height:1350px;overflow:hidden;background:var(--paper)}
@@ -10,56 +10,63 @@ html,body{width:1080px;height:1350px;overflow:hidden;font-family:"Inter",sans-se
 .L{position:absolute;left:0;top:0;width:1080px;height:1350px;opacity:0}
 .rules{position:absolute;left:0;top:0;width:1080px;height:1350px;background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 98px,var(--line) 98px,var(--line) 100px);background-position:0 50px}
 .rules.g{background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 98px,rgba(255,255,255,.07) 98px,rgba(255,255,255,.07) 100px)}
+.ctr{left:0;width:1080px;text-align:center}
 
-/* schermata di blocco */
-#bigclk{left:0;top:300px;width:1080px;text-align:center;font-size:240px;font-weight:800;letter-spacing:-10px;line-height:1}
-#bigdate{left:0;top:570px;width:1080px;text-align:center;font-size:56px;font-weight:700;color:var(--mut)}
-#role{left:140px;top:760px;width:800px;text-align:center;font-size:46px;font-weight:700;line-height:1.25;padding:30px 40px;border:3px solid var(--ink);border-radius:30px;background:#fff}
-#role span{display:block;font-size:40px;font-weight:600;color:var(--mut);margin-top:6px}
-#bar{left:60px;top:56px;font-size:44px;font-weight:800;opacity:0;white-space:nowrap}
+/* 1 */
+#h1{top:360px;font-size:270px;font-weight:800;letter-spacing:-12px;line-height:1;color:var(--paper)}
+#h2{top:700px;font-size:70px;font-weight:800;letter-spacing:-2px;color:var(--mint)}
+
+/* carta */
+#bar{left:60px;top:56px;font-size:44px;font-weight:800;white-space:nowrap}
 #bar span{font-weight:600;color:var(--mut)}
 #lg{position:absolute;left:900px;top:36px;width:120px}
-
-/* notifiche */
-.nt{position:absolute;left:60px;top:560px;width:960px;padding:36px 48px 44px;background:#fff;border:3px solid var(--ink);border-radius:36px;opacity:0;box-shadow:0 14px 0 rgba(30,35,33,.06)}
-.nh{display:flex;align-items:center;gap:20px;font-size:32px;font-weight:700;color:var(--mut);margin-bottom:20px}
-.nh i{width:54px;height:54px;border-radius:50%;background:var(--grey);flex:none}
+.nt{position:absolute;left:60px;top:0;width:960px;padding:30px 44px 36px;background:#fff;border:3px solid var(--ink);border-radius:34px;opacity:0;transform-origin:50% 0}
+.nh{display:flex;align-items:center;gap:18px;font-size:32px;font-weight:700;color:var(--mut);margin-bottom:14px}
+.nh i{width:48px;height:48px;border-radius:50%;background:var(--grey);flex:none}
 .nh em{margin-left:auto;font-style:normal;font-weight:600}
-.nb{font-size:54px;font-weight:700;line-height:1.2;letter-spacing:-.5px}
-#nm{border:5px solid var(--mint);top:720px}
-#nm .nh i{background:var(--mint)}
+.nb{font-size:52px;font-weight:700;line-height:1.18;letter-spacing:-.5px}
+#stack{left:0;top:0;width:1080px;height:1350px;transform-origin:540px 675px}
 
-/* pila */
-#pile{left:0;top:0;width:1080px;height:1350px;opacity:0}
-.pc{position:absolute;left:150px;width:780px;height:230px;border-radius:32px;background:#E6E9E7;border:3px solid #C9CFCB}
-.pc b{position:absolute;left:44px;height:26px;border-radius:13px;background:#C9CFCB}
-#cnt{left:740px;top:300px;width:170px;height:170px;border-radius:50%;background:var(--ink);color:var(--paper);font-size:84px;font-weight:800;display:flex;align-items:center;justify-content:center;letter-spacing:-3px}
-#ptx{left:60px;top:720px;width:960px;font-size:72px;font-weight:800;letter-spacing:-2px;line-height:1.1;opacity:0}
+/* muro */
+#wall{left:0;top:0;width:1080px;height:1350px;opacity:0}
+.mc{position:absolute;width:210px;height:150px;border-radius:22px;background:#E6E9E7;border:3px solid #C9CFCB}
+.mc b{position:absolute;left:22px;height:16px;border-radius:8px;background:#C9CFCB}
+#slot{border:4px dashed #B5BCB8;background:transparent}
+#mint{position:absolute;width:210px;height:150px;border-radius:22px;background:#fff;border:5px solid var(--mint);opacity:0}
+#mint b{position:absolute;left:22px;height:16px;border-radius:8px;background:var(--mint)}
+#cnt{left:290px;top:600px;width:500px;height:150px;border-radius:75px;background:var(--ink);color:var(--paper);font-size:76px;font-weight:800;display:flex;align-items:center;justify-content:center;letter-spacing:-2px;opacity:0}
+#dif{left:90px;top:1110px;width:900px;height:130px;border-radius:65px;background:var(--paper);border:4px solid var(--mint);font-size:60px;font-weight:800;letter-spacing:-1.5px;display:flex;align-items:center;justify-content:center;opacity:0}
 
 /* messaggio aperto */
-#op{left:60px;top:270px;width:960px;height:760px;background:#fff;border:5px solid var(--mint);border-radius:40px;padding:56px 60px;opacity:0;display:flex;flex-direction:column;justify-content:center}
+#op{left:60px;top:260px;width:960px;height:740px;background:#fff;border:5px solid var(--mint);border-radius:40px;padding:56px 60px;opacity:0;display:flex;flex-direction:column;justify-content:center}
 #op .nh{font-size:36px;margin-bottom:40px}
-#op .nh i{width:66px;height:66px;background:var(--mint)}
-#ob{font-size:68px;font-weight:800;line-height:1.18;letter-spacing:-1.5px}
+#op .nh i{width:64px;height:64px;background:var(--mint)}
+#ob{font-size:70px;font-weight:800;line-height:1.17;letter-spacing:-1.5px}
 #src{border-radius:10px;padding:0 6px;margin:0 -6px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 
-/* due pile */
-.col{position:absolute;top:380px;width:450px;height:640px;opacity:0}
-#cA{left:60px}#cB{left:570px}
-.st{position:absolute;left:0;width:450px;height:470px;border-radius:36px}
-#cA .st{background:#E6E9E7;border:3px solid #C9CFCB}
-#cB .st{background:var(--green);border:5px solid var(--mint)}
-.cn{position:absolute;left:0;top:90px;width:450px;text-align:center;font-size:190px;font-weight:800;letter-spacing:-8px;line-height:1}
-#cA .cn{color:#9AA19D}#cB .cn{color:var(--mint)}
-.cl{position:absolute;left:0;top:330px;width:450px;text-align:center;font-size:48px;font-weight:800}
-#cA .cl{color:#7E8682}#cB .cl{color:var(--paper)}
+/* 7: parlano di sé */
+#d1{left:60px;top:150px;font-size:108px;font-weight:800;letter-spacing:-4px;line-height:1;color:var(--paper)}
+#d1 em{font-style:normal;color:var(--coral)}
+.dm{position:absolute;left:60px;width:960px;padding:30px 44px;border-radius:30px;background:#1A2420;font-size:48px;font-weight:700;line-height:1.2;color:rgba(244,245,243,.78);opacity:0}
+.dm s{text-decoration:none;border-radius:8px;padding:0 6px;margin:0 -6px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 
-#ill{left:0;top:1262px;width:1080px;text-align:center;font-size:34px;font-weight:600;color:var(--mut)}
+/* 10 */
+#LG{background:var(--green)}
+#g1{top:520px;font-size:124px;font-weight:800;letter-spacing:-5px;line-height:1.08;color:var(--paper)}
+#g1 em{font-style:normal;color:var(--mint)}
 
-/* domanda */
-#qq{left:60px;top:470px;width:960px;font-size:104px;font-weight:800;letter-spacing:-3.5px;line-height:1.1}
-#qq em{font-style:normal;color:var(--green2)}
-#qc{display:inline-block;width:10px;height:94px;background:var(--green);vertical-align:-10px;margin-left:6px}
+/* 11 */
+#sA,#sB{position:absolute;top:0;width:540px;height:1350px}
+#sA{left:0;background:#E3E7E4}#sB{left:540px;background:var(--green)}
+.sn{position:absolute;left:0;top:430px;width:540px;text-align:center;font-size:260px;font-weight:800;letter-spacing:-12px;line-height:1}
+.sl{position:absolute;left:0;top:730px;width:540px;text-align:center;font-size:56px;font-weight:800;letter-spacing:-1px}
+#sA .sn{color:#A3AAA6}#sA .sl{color:#7A827E}
+#sB .sn{color:var(--mint)}#sB .sl{color:var(--paper)}
+
+/* 12 */
+#qq{left:60px;top:480px;width:960px;font-size:104px;font-weight:800;letter-spacing:-3.5px;line-height:1.1;color:var(--paper)}
+#qq em{font-style:normal;color:var(--mint)}
+#qc{display:inline-block;width:10px;height:94px;background:var(--mint);vertical-align:-10px;margin-left:6px}
 
 /* card finale */
 #sym{left:380px;top:262px;width:320px;height:320px;mix-blend-mode:screen;opacity:0}
@@ -67,37 +74,41 @@ html,body{width:1080px;height:1350px;overflow:hidden;font-family:"Inter",sans-se
 #e1{top:642px;color:var(--paper)}#e2{top:774px;color:var(--mint)}
 #e3{left:0;top:972px;width:1080px;text-align:center;font-size:40px;font-weight:700;color:var(--paper);opacity:0}
 #e4{left:0;top:1038px;width:1080px;text-align:center;font-size:32px;font-weight:500;color:#BFE9DD;opacity:0}
+
+#ill{left:0;top:1280px;width:1080px;text-align:center;font-size:32px;font-weight:600}
 </style></head><body>
 <div id="stage">
- <div class="L" id="LA" style="opacity:1"><div class="rules"></div>
-  <div id="bigclk" class="abs">9:00</div>
-  <div id="bigdate" class="abs">Martedì 1 dicembre</div>
-  <div id="role" class="abs">Responsabile acquisti<span>Lanfredi Serramenti</span></div>
+ <div class="L" id="LP" style="opacity:1"><div class="rules"></div>
   <div id="bar" class="abs"><b id="bart">9:00</b> <span>· Martedì 1 dicembre</span></div>
-  <div class="nt" id="n0"><div class="nh"><i></i>Nuovo messaggio<em>9:01</em></div><div class="nb">Siamo leader nel settore, possiamo sentirci?</div></div>
-  <div class="nt" id="n1"><div class="nh"><i></i>Nuovo messaggio<em>9:03</em></div><div class="nb">Vorrei presentarvi la nostra azienda.</div></div>
-  <div class="nt" id="n2"><div class="nh"><i></i>Nuovo messaggio<em>9:06</em></div><div class="nb">Avete 10 minuti questa settimana?</div></div>
-  <div class="nt" id="n3"><div class="nh"><i></i>Nuovo messaggio<em>9:09</em></div><div class="nb">Soluzioni innovative per la vostra crescita.</div></div>
-  <div id="pile" class="abs">
-   <div class="pc" style="top:260px;transform:rotate(-3deg)"><b style="top:60px;width:300px"></b><b style="top:120px;width:560px"></b></div>
-   <div class="pc" style="top:290px;transform:rotate(2deg)"><b style="top:60px;width:260px"></b><b style="top:120px;width:600px"></b></div>
-   <div class="pc" style="top:320px;transform:rotate(-1deg)"><b style="top:60px;width:340px"></b><b style="top:120px;width:520px"></b></div>
-   <div class="pc" style="top:350px"><b style="top:60px;width:280px"></b><b style="top:120px;width:580px"></b></div>
-   <div id="cnt" class="abs">4</div>
-   <div id="ptx" class="abs">Da lunedì: 23 messaggi così.</div>
-  </div>
-  <div class="nt" id="nm"><div class="nh"><i></i>Nuovo messaggio<em>9:14</em></div><div class="nb">Ho letto del vostro capannone a Udine…</div></div>
-  <div id="op" class="abs"><div class="nh"><i></i>Messaggio<em>9:14</em></div>
-   <div id="ob"><span id="src">Albo del comune, 18&nbsp;novembre</span>: capannone nuovo a Udine. Chi seguirà la linea?</div></div>
-  <div class="col" id="cA"><div class="st" style="top:24px;transform:rotate(-3deg)"></div><div class="st" style="top:12px;transform:rotate(2deg)"></div><div class="st" style="top:0"></div><div class="cn">23</div><div class="cl">archiviati</div></div>
-  <div class="col" id="cB"><div class="st" style="top:0"></div><div class="cn">1</div><div class="cl">da rispondere</div></div>
-  <div id="ill" class="abs">esempio illustrativo</div>
   <img id="lg" src="../assets/SIFT_simbolo_verde.png">
+  <div id="stack" class="abs">
+   <div class="nt" id="n0"><div class="nh"><i></i>Fornitore<em>9:01</em></div><div class="nb">Siamo leader nel settore, possiamo sentirci?</div></div>
+   <div class="nt" id="n1"><div class="nh"><i></i>Fornitore<em>9:03</em></div><div class="nb">Vorrei presentarvi la nostra azienda.</div></div>
+   <div class="nt" id="n2"><div class="nh"><i></i>Fornitore<em>9:06</em></div><div class="nb">Vi presento il nostro nuovo catalogo.</div></div>
+   <div class="nt" id="n3"><div class="nh"><i></i>Fornitore<em>9:09</em></div><div class="nb">Soluzioni innovative per la vostra crescita.</div></div>
+  </div>
+  <div id="wall" class="abs"></div>
+  <div id="cnt" class="abs">23 da lunedì</div>
+  <div id="dif" class="abs">Poi ne arriva uno diverso.</div>
+  <div id="op" class="abs"><div class="nh"><i></i>Fornitore<em>9:14</em></div>
+   <div id="ob"><span id="src">Albo del comune, 18&nbsp;novembre</span>: capannone nuovo a Udine. Chi seguirà la linea?</div></div>
  </div>
- <div class="L" id="LQ"><div class="rules"></div><div id="qq" class="abs"></div></div>
+ <div class="L" id="LH" style="background:var(--dark);opacity:1"><div class="rules g"></div>
+  <div id="h1" class="abs ctr">9:00</div><div id="h2" class="abs ctr">Il telefono di chi compra.</div></div>
+ <div class="L" id="LD" style="background:var(--dark)"><div class="rules g"></div>
+  <div id="d1" class="abs">Parlano tutti<br><em>di sé.</em></div>
+  <div class="dm" id="m0" style="top:470px"><s>Siamo leader</s> nel settore, possiamo sentirci?</div>
+  <div class="dm" id="m1" style="top:660px">Vorrei presentarvi <s>la nostra azienda.</s></div>
+  <div class="dm" id="m2" style="top:790px">Vi presento <s>il nostro nuovo catalogo.</s></div>
+  <div class="dm" id="m3" style="top:920px"><s>Soluzioni innovative</s> per la vostra crescita.</div>
+ </div>
+ <div class="L" id="LG"><div class="rules g"></div><div id="g1" class="abs ctr">Questo parla<br><em>di loro.</em></div></div>
+ <div class="L" id="LS"><div id="sA"><div class="sn">23</div><div class="sl">archiviati</div></div><div id="sB"><div class="sn">1</div><div class="sl">da rispondere</div></div></div>
+ <div class="L" id="LQ" style="background:var(--dark)"><div class="rules g"></div><div id="qq" class="abs"></div></div>
  <div class="L" id="LF" style="background:var(--green)"><div class="rules g"></div>
   <img id="sym" class="abs" src="../assets/SIFT_simbolo_bianco_su_nero.png"><div id="e1" class="abs">TRA LE RIGHE,</div><div id="e2" class="abs">OLTRE LA LISTA.</div>
   <div id="e3" class="abs">sifttechnology.com</div><div id="e4" class="abs">leggere un’azienda prima di parlarle</div></div>
+ <div id="ill" class="abs">esempio illustrativo</div>
 </div>
 <script>
 const $=id=>document.getElementById(id);
@@ -105,56 +116,75 @@ const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
 const ex=x=>{x=cl(x);return x>=1?1:1-Math.pow(2,-10*x)};
 const io=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
 const bk=x=>{x=cl(x);const c1=1.9,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
-// tempi (s) dal testo bozza 3
-const T2=3.0,T3=5.7,T4=7.8,T5=9.9,T6=12.3,T7=14.4,T8=17.1,T9=21.3,T10=23.4,T11=26.1,END=29.5;
-const NA=[T2,T3,T4,T5], NB=[T3,T4,T5,T6];
-const CLK=[[0,'9:00'],[T2,'9:01'],[T3,'9:03'],[T4,'9:06'],[T5,'9:09'],[T6,'9:12'],[T7,'9:14']];
+// tempi (testo bozza 4)
+const T2=2.7,T3=5.1,T4=7.2,T5=9.3,T6=11.7,T7=13.8,T8=16.5,T9=18.9,T10=23.1,T11=25.2,T12=27.6,T13=30.6,END=34.0;
+const NA=[T2,T3,T4,T5];
+const CLK=[[0,'9:00'],[T2,'9:01'],[T3,'9:03'],[T4,'9:06'],[T5,'9:09'],[T6,'9:12'],[T8,'9:14']];
 const QS="Il tuo messaggio, in quale pila finisce?";
+const W=document.getElementById('wall'); const GX=75,GY=190,CW=210,CH=150,GAP=30,SLOT=14;
+const cells=[];
+for(let r=0;r<6;r++)for(let c=0;c<4;c++){ const k=r*4+c; const e=document.createElement('div'); e.className='mc'; if(k===SLOT)e.id='slot';
+  e.style.left=(GX+c*(CW+GAP))+'px'; e.style.top=(GY+r*(CH+GAP))+'px';
+  if(k!==SLOT) e.innerHTML=`<b style="top:34px;width:${80+(k*37)%70}px"></b><b style="top:70px;width:${130+(k*53)%40}px"></b><b style="top:100px;width:${90+(k*29)%60}px"></b>`;
+  W.appendChild(e); cells.push(e); }
+const mint=document.createElement('div'); mint.id='mint'; const sc=cells[SLOT]; mint.style.left=sc.style.left; mint.style.top=sc.style.top;
+mint.innerHTML='<b style="top:34px;width:90px"></b><b style="top:70px;width:150px"></b><b style="top:100px;width:110px"></b>'; W.appendChild(mint);
+const fade=(t,a,b)=>cl((t-a)/.35)*(1-cl((t-b)/.35));
 window.setT=function(t){
   window.__t=t;
-  // livelli con dissolvenza
-  $('LA').style.opacity=1-cl((t-T10)/.4);
-  $('LQ').style.opacity=cl((t-T10)/.4)*(1-cl((t-T11)/.4));
-  $('LF').style.opacity=cl((t-T11)/.4);
-  // 1: schermata di blocco, poi l'ora sale nella barra
-  const up=io((t-(T2-.45))/.45);
-  $('bigclk').style.opacity=(1-up)*cl(t/.3+.6); $('bigclk').style.transform=`translateY(${-up*220}px) scale(${1-.4*up})`;
-  $('bigdate').style.opacity=(1-up)*cl((t-.4)/.3); $('bigdate').style.transform=`translateY(${(1-ex((t-.4)/.5))*20-up*200}px)`;
-  $('role').style.opacity=(1-up)*cl((t-.9)/.3); $('role').style.transform=`translateY(${(1-ex((t-.9)/.5))*24-up*160}px)`;
-  $('bar').style.opacity=cl((t-(T2-.2))/.3);
+  $('LH').style.opacity=1-cl((t-(T2-.35))/.35);
+  $('LP').style.opacity=t<T10?1:1-cl((t-(T10+.5))/.2);
+  $('LD').style.opacity=fade(t,T7,T8);
+  $('LG').style.opacity=(t>=T10&&t<T11+.4)?1:0;
+  const rr=io((t-T10)/.6)*1500; $('LG').style.clipPath=`circle(${rr}px at 330px 560px)`;
+  $('LS').style.opacity=(t>=T11&&t<T12+.35)?1:0;
+  $('LQ').style.opacity=fade(t,T12,T13);
+  $('LF').style.opacity=cl((t-T13)/.4);
+  // 1
+  $('h1').style.transform=`scale(${1.08-.08*ex(t/.8)})`; $('h1').style.opacity=cl(t/.25+.5);
+  $('h2').style.opacity=cl((t-.6)/.3); $('h2').style.transform=`translateY(${(1-ex((t-.6)/.5))*24}px)`;
   let c='9:00'; CLK.forEach(([a,s])=>{if(t>=a)c=s}); $('bart').textContent=c;
-  // 2-5: notifiche generiche, arrivano dall'alto e vengono scartate a sinistra
-  NA.forEach((a,i)=>{ const e=$('n'+i); const p=bk((t-a)/.38); const q=io((t-NB[i])/.42);
-    e.style.opacity=cl((t-a)/.1)*(1-cl((t-NB[i]-.3)/.12));
-    e.style.transform=`translate(${-q*1150}px,${(1-p)*-110}px) rotate(${-q*7}deg)`; });
-  // 6: la pila e il contatore
-  const pv=cl((t-T6)/.25)*(t<T8?1:1-cl((t-T8)/.3));
-  $('pile').style.opacity=pv;
-  const mv=io((t-T7)/.5);
-  $('pile').style.transform=`translateY(${mv*20}px) scale(${1-.3*mv})`;
-  $('pile').style.transformOrigin='50% 20%';
-  const n=Math.round(4+19*io((t-(T6+.25))/.9)); $('cnt').textContent=t<T6+.25?4:n;
-  $('ptx').style.opacity=cl((t-(T6+.9))/.3)*(1-cl((t-T7)/.3)); $('ptx').style.transform=`translateY(${(1-ex((t-(T6+.9))/.5))*24}px)`;
-  // 7: la notifica diversa
-  { const e=$('nm'); const p=bk((t-T7)/.4); e.style.opacity=cl((t-T7)/.1)*(1-cl((t-T8)/.25));
-    e.style.transform=`translateY(${(1-p)*-110}px) scale(${1+.04*Math.sin(cl((t-(T7+.6))/.5)*Math.PI)})`; }
-  // 8: il messaggio si apre
-  { const p=bk((t-T8)/.4); const o=$('op'); const out=io((t-T9)/.45);
-    o.style.opacity=cl((t-T8)/.12)*(1-out);
-    o.style.transform=`translate(${out*250}px,${out*120}px) scale(${(.86+.14*p)*(1-.5*out)})`;
-    const h=ex((t-(T8+.9))/.4); $('src').style.background=`rgba(95,208,180,${.55*h})`; }
-  // 9: due pile
-  [['cA',T9+.15],['cB',T9+.55]].forEach(([id,a])=>{ const e=$(id); const p=bk((t-a)/.35); e.style.opacity=cl((t-a)/.08); e.style.transform=`scale(${.85+.15*p}) translateY(${(1-p)*30}px)`; });
-  $('ill').style.opacity=1;
-  // 10: la domanda scritta
-  const m=Math.floor(cl((t-(T10+.4))/1.5)*QS.length);
-  const done=t>T10+1.9; $('qq').innerHTML=QS.slice(0,m).replace('pila','<em>pila</em>')+((done&&Math.floor(t*2.4)%2===1)?'<span id="qc" style="opacity:0"></span>':'<span id="qc"></span>');
-  // 11: card finale
-  const F0=T11; const sy=bk((t-F0)/.45); $('sym').style.opacity=cl((t-F0)/.1); $('sym').style.transform=`scale(${.5+.5*sy})`;
+  // 2-5: pila che cresce
+  let n=0; NA.forEach(a=>{ n+=io((t-a)/.45) });
+  const y0=560-(Math.max(n,1)-1)*137;
+  NA.forEach((a,i)=>{ const e=$('n'+i); let s=0; NA.forEach((b,j)=>{ if(j>i) s+=io((t-b)/.45) });
+    const p=bk((t-a)/.4);
+    e.style.opacity=cl((t-a)/.1)*(1-.55*cl(s));
+    e.style.transform=`translateY(${y0+s*274+(1-p)*-120}px) scale(${1-.04*cl(s)})`; });
+  // 6: muro
+  const z=io((t-T6)/.6);
+  $('stack').style.transform=`scale(${1-.7*z})`; $('stack').style.opacity=1-z;
+  $('wall').style.opacity=t<T6?0:(t<T9?1:1-cl((t-T9)/.35));
+  cells.forEach((e,k)=>{ const a=T6+.15+k*.025; const p=bk((t-a)/.3); e.style.opacity=cl((t-a)/.08)*(t>=T8?1-.65*cl((t-T8)/.4):1); e.style.transform=`scale(${.7+.3*p})`; });
+  const cp=bk((t-(T6+.6))/.35); $('cnt').style.opacity=cl((t-(T6+.6))/.08)*(1-cl((t-T7)/.25)); $('cnt').style.transform=`scale(${.8+.2*cp})`;
+  // 8
+  { const p=bk((t-(T8+.3))/.45); const g=cl((t-(T8+.3))/.1); const up=io((t-(T8+.9))/.5);
+    mint.style.opacity=g; mint.style.transform=`scale(${(.6+.4*p)*(1+.5*up)})`; mint.style.zIndex=5;
+    mint.style.boxShadow=`0 0 0 ${18*Math.sin(cl((t-(T8+.4))/.8)*Math.PI)}px rgba(95,208,180,.35)`; }
+  $('dif').style.opacity=cl((t-(T8+.9))/.3)*(1-cl((t-T9)/.25)); $('dif').style.transform=`translateY(${(1-ex((t-(T8+.9))/.5))*30}px)`;
+  // 9
+  { const p=bk((t-T9)/.45); const o=$('op'); o.style.opacity=cl((t-T9)/.12); o.style.transform=`scale(${.4+.6*p})`; o.style.transformOrigin='45% 45%';
+    const h=ex((t-(T9+1.0))/.4); $('src').style.background=`rgba(95,208,180,${.6*h})`; }
+  // 7
+  $('d1').style.opacity=cl((t-(T7+.2))/.3); $('d1').style.transform=`translateY(${(1-ex((t-(T7+.2))/.5))*24}px)`;
+  [0,1,2,3].forEach(i=>{ const a=T7+.15+i*.1; const e=$('m'+i); e.style.opacity=cl((t-a)/.2); e.style.transform=`translateY(${(1-ex((t-a)/.4))*20}px)`;
+    const h=ex((t-(T7+.8+i*.3))/.3); const s=e.querySelector('s'); s.style.background=`rgba(255,90,60,${.9*h})`; s.style.color=h>.4?'#fff':'inherit'; });
+  // 10
+  const gp=bk((t-(T10+.35))/.35); $('g1').style.opacity=cl((t-(T10+.35))/.08); $('g1').style.transform=`scale(${1.15-.15*gp})`;
+  // 11
+  const sa=ex((t-T11)/.45), sb=ex((t-(T11+.4))/.45);
+  $('sA').style.transform=`translateX(${-(1-sa)*540}px)`; $('sB').style.transform=`translateX(${(1-sb)*540}px)`;
+  // 12
+  const m=Math.floor(cl((t-(T12+.35))/1.5)*QS.length); const done=t>T12+1.85;
+  $('qq').innerHTML=QS.slice(0,m).replace('pila','<em>pila</em>')+((done&&Math.floor(t*2.4)%2===1)?'<span id="qc" style="opacity:0"></span>':'<span id="qc"></span>');
+  // 13
+  const F0=T13; const sy=bk((t-F0)/.45); $('sym').style.opacity=cl((t-F0)/.1); $('sym').style.transform=`scale(${.5+.5*sy})`;
   const k1=bk((t-(F0+.4))/.25),k2=bk((t-(F0+1.1))/.25);
   $('e1').style.opacity=cl((t-(F0+.4))/.06); $('e1').style.transform=`scale(${1.18-.18*k1})`;
   $('e2').style.opacity=cl((t-(F0+1.1))/.06); $('e2').style.transform=`scale(${1.18-.18*k2})`;
   $('e3').style.opacity=cl((t-(F0+2.0))/.4); $('e4').style.opacity=cl((t-(F0+2.6))/.4);
+  const dark=(t<T2-.2)||(t>=T7&&t<T8)||(t>=T10+.3&&t<T11);
+  const ill=$('ill'); ill.style.opacity=(t<T11+.1)?1:0; ill.style.color=dark?'rgba(244,245,243,.55)':(t>=T11?'rgba(30,35,33,.55)':'#6B7370');
 };
 window.setT(0);
 </script></body></html>

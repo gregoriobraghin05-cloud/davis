@@ -17,13 +17,31 @@ Dinamicità = cambio di schermate (una ogni 2,5-3,5 s), sempre con 0,3 s a parol
 
 ---
 
-## Video 3: "Il costo di non sapere", visto da chi riceve
+## Video 3: "Il costo di non sapere", visto da chi riceve (bozza 4)
 
-Il costo si vede senza accusare chi guarda: i messaggi generici sono "di altri", chi guarda si chiede dove finisce il suo.
-"esempio illustrativo" in basso dalla prima schermata. Transizioni: dissolvenze, niente wipe verde (lo riserviamo ai video 1-2 e 8).
+Concetto da far capire anche a chi apre il profilo per caso: **i messaggi ignorati parlano di chi scrive, quello che riceve risposta parla di chi legge.**
+Ogni schermata ha una composizione diversa (fondo scuro, pila che cresce, muro di notifiche, evidenziazioni corallo, apertura a tutto schermo, schermo diviso).
+"esempio illustrativo" in basso fino alla domanda.
 
 | # | t (s) | schermata | testo a schermo | parole | effetto |
 |---|---|---|---|---|---|
+| 1 | 0,0-2,7 | fondo scuro, ora gigante | "9:00" · "Il telefono di chi compra." | 5 | Giorno segnato |
+| 2 | 2,7-5,1 | carta, prima notifica al centro | "Siamo leader nel settore, possiamo sentirci?" | 6 | chat bubble |
+| 3 | 5,1-7,2 | la seconda arriva sopra, la prima scende e sbiadisce | "Vorrei presentarvi la nostra azienda." | 5 | chat bubble |
+| 4 | 7,2-9,3 | la pila cresce | "Vi presento il nostro nuovo catalogo." | 6 | chat bubble |
+| 5 | 9,3-11,7 | la pila riempie lo schermo | "Soluzioni innovative per la vostra crescita." | 6 | chat bubble |
+| 6 | 11,7-13,8 | zoom indietro: muro di 23 notifiche grigie e un posto vuoto | "23 da lunedì" | 3 | papers sucked + 11 tiny a cascata |
+| 7 | 13,8-16,5 | fondo scuro, i 4 messaggi con le parole su di sé in corallo | "Parlano tutti di sé." | 4 | 17 mark x4 |
+| 8 | 16,5-18,9 | il muro torna, il posto vuoto si accende di menta | "Poi ne arriva uno diverso." | 5 | chat bubble + 13 sale |
+| 9 | 18,9-23,1 | il messaggio si apre a tutto schermo, la fonte si evidenzia | "Albo del comune, 18 novembre: capannone nuovo a Udine. Chi seguirà la linea?" | 12 | soft computer window + 17 mark |
+| 10 | 23,1-25,2 | il verde si apre a cerchio dalla fonte | "Questo parla di loro." | 4 | 12 punch |
+| 11 | 25,2-27,6 | schermo diviso: metà grigia, metà verde | "23 archiviati" · "1 da rispondere" | 5 | 11 tiny + 12 punch |
+| 12 | 27,6-30,6 | fondo scuro, scritta a macchina | "Il tuo messaggio, in quale pila finisce?" | 7 | typing |
+| 13 | 30,6-34,0 | card finale | "TRA LE RIGHE, OLTRE LA LISTA." + sito | | 19 + 18 glass |
+
+Durata ~34 s, 13 schermate (una ogni 2,6 s). Date: 1 dicembre 2026 è martedì.
+
+---|---|---|---|---|---|
 | 1 | 0,0-3,0 | schermata di blocco: ora "9:00", sotto il ruolo | "Martedì 1 dicembre" · "Responsabile acquisti, Lanfredi Serramenti" | 7 | Giorno segnato |
 | 2 | 3,0-5,7 | arriva una notifica | "Siamo leader nel settore, possiamo sentirci?" | 6 | chat bubble |
 | 3 | 5,7-7,8 | scartata a sinistra, ne arriva un'altra | "Vorrei presentarvi la nostra azienda." | 5 | 11 tiny + chat bubble |
