@@ -30,6 +30,7 @@ Non puoi ascoltare l'audio: la sincronia degli effetti e' calcolata sui tempi di
 
 ## Regole editoriali
 - Niente voce (decisione di Davis): solo grafica ed effetti sonori. Usa SEMPRE gli effetti gia' presenti nelle sue librerie, mai suoni nuovi.
+- Eccezione (Davis 30/11, video 3): ammessi anche suoni generati con earshot, salvati in `effetti/EARSHOT/` (nel repo). I 5 suoni di Davis caricati il 30/11 stanno in `effetti/PROVVISORI/` (non nel repo). Video 3 usa `mix_provvisorio.py`.
 - Mappa effetti: chat = "Soft chat message bubble"; puntini che scrivono = "Very soft typing indicator" (anche per il testo scritto a macchina); date = "Giorno segnato"; tessere/carte = "Single card flip"; fusione/risucchio = "Papers rapidly sucked"; interfaccia che si apre = "Soft computer window"; wipe = EFFETTI 15; elemento che sale = 13; micro-elementi = 11 "tiny"; accenti = 12 "punch"; evidenziazione/riga che si accende = 17 "mark"; finale = 19 + 18 "glass".
 - Nessun nome di azienda reale. I casi inventati portano la dicitura "esempio illustrativo". SIFT non e' presentato come intelligenza artificiale. Nessun prezzo. Non scrivere "dati non ricercabili sul web": e' falso. Il vero concetto e' "non stanno in nessuna lista".
 - Ogni video chiude con la card "TRA LE RIGHE, OLTRE LA LISTA." e il sito.
