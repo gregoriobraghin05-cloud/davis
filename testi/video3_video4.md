@@ -17,21 +17,21 @@ Dinamicità = cambio di schermate (una ogni 2,5-3,5 s), sempre con 0,3 s a parol
 
 ---
 
-## Video 3: "Il costo di non sapere", visto da chi riceve (bozza 5, indicazioni di Davis 30/11)
+## Video 3: "Il costo di non sapere", visto da chi riceve (bozza 6, indicazioni di Davis 30/11)
 
-Concetto: i messaggi ignorati parlano di chi scrive; quello che riceve risposta parla di chi lo riceve.
+Concetto: i messaggi ignorati parlano di chi scrive (parole in corallo); quello che riceve risposta parla di chi lo riceve (parole in menta). Un cerchio menta mostra ogni tocco sulle notifiche.
 
 | # | t (s) | schermata | testo a schermo | parole | effetto |
 |---|---|---|---|---|---|
 | 1 | 0,0-3,0 | telefono, fondo scuro | "9:00" · "Martedì 1 dicembre" · "Il telefono di chi compra." | 8 | Giorno segnato |
 | 2 | 3,0-5,7 | arriva una notifica, viene toccata | "Siamo leader nel settore, possiamo sentirci?" | 6 | chat bubble + tiny |
-| 3 | 5,7-10,5 | si apre: "Messaggi, ultima settimana", le righe scorrono | 6 messaggi dal 23 novembre al 1 dicembre, tutti su di sé | | soft computer window |
-| 4 | 10,5-12,9 | zoom indietro sul muro | "23 in una settimana" | 4 | papers sucked + punch |
-| 5 | 12,9-15,9 | verde2 della palette, parole su di sé in corallo | "Parlano tutti di sé." | 4 | 17 mark x4 |
-| 6 | 15,9-18,3 | di nuovo il telefono, ora aggiornata | "11:42" · "Martedì 1 dicembre" · "Poi ne arriva uno diverso." | 8 | Giorno segnato |
-| 7 | 18,3-21,0 | notifica con bordo menta, toccata | "Ho letto del vostro capannone a Udine…" | 7 | chat bubble + tiny |
-| 8 | 21,0-25,2 | si apre, focus sul messaggio, la fonte si accende | "Albo del comune, 18 novembre: capannone nuovo a Udine. Chi seguirà la linea?" | 12 | soft computer window + mark |
-| 9 | 25,2-27,6 | verde a cerchio dalla fonte | "Questo parla di chi lo riceve." | 6 | 15 + punch |
+| 3 | 5,7-9,9 | si apre: "Messaggi, ultima settimana", le righe scorrono | 6 messaggi dal 23 novembre al 1 dicembre, tutti su di sé | | soft computer window |
+| 4 | 9,9-12,3 | zoom indietro sul muro | "23 in una settimana" | 4 | papers sucked + punch |
+| 5 | 12,3-15,3 | verde2 della palette, parole su di sé in corallo | "Parlano tutti di sé." | 4 | 17 mark x4 |
+| 6 | 15,3-17,7 | di nuovo il telefono, ora aggiornata | "11:42" · "Martedì 1 dicembre" · "Poi ne arriva uno diverso." | 8 | Giorno segnato |
+| 7 | 17,7-20,4 | notifica con bordo menta, toccata | "Ho visto il vostro nuovo capannone a Udine…" | 8 | chat bubble + tiny |
+| 8 | 20,4-25,2 | si apre, focus sul messaggio: fonte in etichetta, "il vostro nuovo capannone a Udine" in menta | "Ho visto il vostro nuovo capannone a Udine. Chi seguirà la linea?" · "albo del comune · 18 novembre" | 17 (8 già lette) | soft computer window + mark |
+| 9 | 25,2-27,6 | verde a cerchio dalla fonte | "Questo parla di te." | 4 | 15 + punch |
 | 10 | 27,6-30,0 | schermo diviso | "23 archiviati" · "1 da rispondere" | 5 | tiny + punch |
 | 11 | 30,0-33,0 | fondo scuro, scritta a macchina | "Il tuo messaggio, in quale pila finisce?" | 7 | typing |
 | 12 | 33,0-36,4 | card finale | | | 19 + 18 glass |

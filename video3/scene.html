@@ -57,10 +57,12 @@ html,body{width:1080px;height:1350px;overflow:hidden;font-family:"Inter",sans-se
 #op .nh{font-size:36px;margin-bottom:40px}
 #op .nh i{width:64px;height:64px;background:var(--mint)}
 #ob{font-size:70px;font-weight:800;line-height:1.17;letter-spacing:-1.5px}
-#src{border-radius:10px;padding:0 6px;margin:0 -6px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+#you{border-radius:10px;padding:0 6px;margin:0 -6px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+#src{align-self:flex-start;margin-top:40px;padding:10px 28px;border:4px solid var(--mint);border-radius:30px;font-size:40px;font-weight:700;color:var(--green2);opacity:0}
+.tap{position:absolute;left:480px;top:860px;width:120px;height:120px;border-radius:50%;background:rgba(95,208,180,.45);border:4px solid var(--mint);opacity:0;z-index:6}
 
 #LG{background:var(--green)}
-#g1{top:500px;font-size:112px;font-weight:800;letter-spacing:-4.5px;line-height:1.1;color:var(--paper)}
+#g1{top:480px;font-size:130px;font-weight:800;letter-spacing:-4.5px;line-height:1.1;color:var(--paper)}
 #g1 em{font-style:normal;color:var(--mint)}
 
 #sA,#sB{position:absolute;top:0;width:540px;height:1350px}
@@ -86,8 +88,9 @@ html,body{width:1080px;height:1350px;overflow:hidden;font-family:"Inter",sans-se
  <!-- telefono (schermata di blocco) -->
  <div class="L" id="LH" style="background:var(--dark);opacity:1"><div class="rules g"></div>
   <div id="h1" class="abs ctr">9:00</div><div id="hd" class="abs ctr">Martedì 1 dicembre</div><div id="h2" class="abs ctr">Il telefono di chi compra.</div>
+  <div class="tap" id="tA"></div><div class="tap" id="tB"></div>
   <div class="nt" id="nA"><div class="nh"><i></i>Fornitore<em>9:00</em></div><div class="nb">Siamo leader nel settore, possiamo sentirci?</div></div>
-  <div class="nt" id="nB"><div class="nh"><i></i>Fornitore<em>11:42</em></div><div class="nb">Ho letto del vostro capannone a Udine…</div></div>
+  <div class="nt" id="nB"><div class="nh"><i></i>Fornitore<em>11:42</em></div><div class="nb">Ho visto il vostro nuovo capannone a Udine…</div></div>
  </div>
  <!-- messaggi della settimana -->
  <div class="L pp" id="LI"><div class="rules"></div>
@@ -109,8 +112,8 @@ html,body{width:1080px;height:1350px;overflow:hidden;font-family:"Inter",sans-se
  <!-- messaggio aperto -->
  <div class="L pp" id="LO"><div class="rules"></div><div class="bar"><b>11:42</b> <span>· Martedì 1 dicembre</span></div><img class="lg" src="../assets/SIFT_simbolo_verde.png">
   <div id="op" class="abs"><div class="nh"><i></i>Fornitore<em>11:42</em></div>
-   <div id="ob"><span id="src">Albo del comune, 18&nbsp;novembre</span>: capannone nuovo a Udine. Chi seguirà la linea?</div></div></div>
- <div class="L" id="LG"><div class="rules g"></div><div id="g1" class="abs ctr">Questo parla<br><em>di chi lo riceve.</em></div></div>
+   <div id="ob">Ho visto <span id="you">il vostro nuovo capannone a Udine</span>. Chi seguirà la linea?</div><div id="src">albo del comune · 18 novembre</div></div></div>
+ <div class="L" id="LG"><div class="rules g"></div><div id="g1" class="abs ctr">Questo parla<br><em>di te.</em></div></div>
  <div class="L" id="LS"><div id="sA"><div class="sn">23</div><div class="sl">archiviati</div></div><div id="sB"><div class="sn">1</div><div class="sl">da rispondere</div></div></div>
  <div class="L" id="LQ" style="background:var(--dark)"><div class="rules g"></div><div id="qq" class="abs"></div></div>
  <div class="L" id="LF" style="background:var(--green)"><div class="rules g"></div>
@@ -125,7 +128,7 @@ const ex=x=>{x=cl(x);return x>=1?1:1-Math.pow(2,-10*x)};
 const io=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
 const bk=x=>{x=cl(x);const c1=1.9,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
 // tempi (testo bozza 5)
-const T2=3.0,TAP=5.3,T3=5.7,T4=10.5,T5=12.9,T6=15.9,T6B=18.3,TAP2=20.6,T7=21.0,T8=25.2,T9=27.6,T10=30.0,T11=33.0,END=36.4;
+const T2=3.0,TAP=5.3,T3=5.7,T4=9.9,T5=12.3,T6=15.3,T6B=17.7,TAP2=20.0,T7=20.4,T8=25.2,T9=27.6,T10=30.0,T11=33.0,END=36.4;
 const QS="Il tuo messaggio, in quale pila finisce?";
 // righe della settimana
 const RW=[['Mar 1 dic','Siamo leader nel settore, possiamo sentirci?'],['Lun 30 nov','Abbiamo 30 anni di esperienza nel vostro mercato.'],
@@ -157,6 +160,7 @@ window.setT=function(t){
   $('h2').style.opacity=cl((t-b-.7)/.3); $('h2').style.transform=`translateY(${(1-ex((t-b-.7)/.5))*24}px)`;
   [['nA',T2,TAP],['nB',T6B,TAP2]].forEach(([id,a,tp])=>{ const e=$(id); const p=bk((t-a)/.4); const tap=Math.sin(cl((t-tp)/.3)*Math.PI);
     e.style.opacity=cl((t-a)/.1)*(id==='nA'&&second?0:1); e.style.transform=`translateY(${(1-p)*-110}px) scale(${1-.035*tap})`; });
+  [['tA',TAP],['tB',TAP2]].forEach(([id,a])=>{ const e=$(id); const q=cl((t-a)/.45); e.style.opacity=(t>=a&&t<a+.45)?(1-q):0; e.style.transform=`scale(${.4+1.2*q})`; });
   // messaggi della settimana: si apre dalla notifica, le righe scorrono
   $('LI').style.opacity=(t>=T3&&t<T4+.6)?1:0; $('LI').style.clipPath=openClip(t,T3);
   rows.forEach((e,i)=>{ const a=T3+.35+i*.12; e.style.opacity=cl((t-a)/.2); e.style.transform=`translateY(${(1-ex((t-a)/.4))*30}px)`; });
@@ -173,9 +177,10 @@ window.setT=function(t){
     const h=ex((t-(T5+.9+i*.35))/.3); const s=e.querySelector('s'); s.style.background=`rgba(255,90,60,${.95*h})`; s.style.color=h>.4?'#fff':'inherit'; });
   // messaggio aperto
   $('LO').style.opacity=(t>=T7&&t<T8+.7)?1:0; $('LO').style.clipPath=openClip(t,T7);
-  $('src').style.background=`rgba(95,208,180,${.6*ex((t-(T7+1.0))/.4)})`;
+  { const sp=bk((t-(T7+.6))/.35); $('src').style.opacity=cl((t-(T7+.6))/.1); $('src').style.transform=`scale(${.85+.15*sp})`; }
+  $('you').style.background=`rgba(95,208,180,${.6*ex((t-(T7+1.7))/.4)})`;
   // cerchio verde
-  $('LG').style.opacity=(t>=T8&&t<T9+.5)?1:0; $('LG').style.clipPath=`circle(${io((t-T8)/.6)*1500}px at 330px 560px)`;
+  $('LG').style.opacity=(t>=T8&&t<T9+.5)?1:0; $('LG').style.clipPath=`circle(${io((t-T8)/.6)*1500}px at 560px 520px)`;
   const gp=bk((t-(T8+.35))/.35); $('g1').style.opacity=cl((t-(T8+.35))/.08); $('g1').style.transform=`scale(${1.15-.15*gp})`;
   // pile
   $('LS').style.opacity=(t>=T9&&t<T10+.35)?1:0;
