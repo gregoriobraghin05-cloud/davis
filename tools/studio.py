@@ -46,7 +46,7 @@ def build(v,ver):
     render(v); mix(v); b=os.path.join(ROOT,v,"build"); out=os.path.join(ROOT,v,"out"); os.makedirs(out,exist_ok=True)
     sil=os.path.join(b,"silent.mp4"); o=os.path.join(out,f"{cfg(v)['name']}_{ver}.mp4")
     subprocess.check_call(["ffmpeg","-y","-loglevel","error","-f","concat","-safe","0","-i",os.path.join(b,"list.txt"),"-c","copy",sil])
-    subprocess.check_call(["ffmpeg","-y","-loglevel","error","-i",sil,"-i",os.path.join(b,"sfx.wav"),"-map","0:v","-map","1:a","-c:v","copy","-c:a","aac","-b:a","192k","-af","loudnorm=I=-17:TP=-2:LRA=9,alimiter=limit=0.7:level=false,aresample=48000","-shortest",o])
+    subprocess.check_call(["ffmpeg","-y","-loglevel","error","-i",sil,"-i",os.path.join(b,"sfx.wav"),"-map","0:v","-map","1:a","-c:v","copy","-c:a","aac","-b:a","192k","-af","loudnorm=I=-17:TP=-2:LRA=9,alimiter=limit=0.6:level=false,aresample=48000","-shortest",o])
     print("pronto:",o)
 if __name__=="__main__":
     c,v=sys.argv[1],sys.argv[2]
