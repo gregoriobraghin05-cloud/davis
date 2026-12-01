@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><title>Piano editoriale video SIFT</title>
+<style>
+@font-face{font-family:"Inter";src:url("../assets/fonts/Inter-Regular.otf");font-weight:400}@font-face{font-family:"Inter";src:url("../assets/fonts/Inter-SemiBold.otf");font-weight:600}@font-face{font-family:"Inter";src:url("../assets/fonts/Inter-Bold.otf");font-weight:700}@font-face{font-family:"Inter";src:url("../assets/fonts/Inter-ExtraBold.otf");font-weight:800}
+:root{--paper:#F4F5F3;--ink:#1E2321;--green:#0B3D33;--green2:#0F5143;--mint:#5FD0B4;--coral:#FF5A3C;--mut:#6B7370;--line:#E1E5E2}
+@page{size:A4 landscape;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Inter",sans-serif;color:var(--ink);background:var(--paper);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.pg{width:297mm;height:210mm;padding:16mm 18mm;position:relative;page-break-after:always;overflow:hidden;background:var(--paper)}
+.pg.g{background:var(--green);color:var(--paper)}
+.ey{font-size:10pt;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--green2);margin-bottom:5mm}
+.g .ey{color:var(--mint)}
+h1{font-size:34pt;font-weight:800;letter-spacing:-.02em;line-height:1.05;margin-bottom:6mm}
+h2{font-size:24pt;font-weight:800;letter-spacing:-.015em;line-height:1.1;margin-bottom:6mm}
+p,li{font-size:11.5pt;line-height:1.45}
+.lead{font-size:14pt;line-height:1.4;max-width:220mm}
+.mut{color:var(--mut)}
+.g .mut{color:rgba(244,245,243,.7)}
+.ft{position:absolute;left:18mm;bottom:9mm;font-size:8.5pt;color:var(--mut)}
+.g .ft{color:rgba(244,245,243,.6)}
+.cols{display:grid;gap:7mm}
+.c2{grid-template-columns:1fr 1fr}.c3{grid-template-columns:1fr 1fr 1fr}.c4{grid-template-columns:repeat(4,1fr)}
+.box{background:#fff;border:1.5px solid var(--ink);border-radius:5mm;padding:5mm 6mm}
+.box h3{font-size:12pt;font-weight:800;margin-bottom:2.5mm}
+.box.m{border-color:var(--mint);border-width:2px}
+.n{font-size:20pt;font-weight:800;color:var(--green2);line-height:1;margin-bottom:2mm}
+ul{padding-left:5mm}li{margin-bottom:1.6mm}
+table{width:100%;border-collapse:collapse;font-size:9.6pt}
+th{text-align:left;font-size:8.5pt;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);font-weight:700;padding:2mm 2.5mm;border-bottom:1.5px solid var(--ink)}
+td{padding:2.2mm 2.5mm;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.35}
+td.k{font-weight:800;color:var(--green2);width:8mm}
+td b{font-weight:700}
+.st{display:inline-block;font-size:8pt;font-weight:700;padding:.6mm 2.2mm;border-radius:3mm;white-space:nowrap}
+.s1{background:var(--green);color:var(--paper)}.s2{background:var(--mint);color:var(--ink)}.s3{background:#fff;border:1px solid var(--coral);color:var(--coral)}.s4{background:#E3E7E4;color:var(--mut)}
+.claim{font-size:40pt;font-weight:800;letter-spacing:-.02em;line-height:1.02}
+.claim em{font-style:normal;color:var(--mint)}
+.need{border-left:2.2mm solid var(--mint);padding:3mm 0 3mm 6mm;font-size:17pt;font-weight:700;line-height:1.3;margin:6mm 0}
+.flow{display:flex;align-items:center;gap:4mm;margin-top:6mm}
+.flow div{flex:1;background:#fff;border:1.5px solid var(--ink);border-radius:4mm;padding:4mm 5mm;font-size:11pt}
+.flow div b{display:block;font-size:12.5pt;margin-bottom:1mm}
+.flow span{font-size:16pt;font-weight:800;color:var(--green2)}
+.flow div.m{border:2px solid var(--mint);background:#EEF9F5}
+</style></head><body>
+
+<!-- 1 copertina -->
+<section class="pg g">
+ <div class="ey">Strategia editoriale · 6 settimane · aggiornato al 1/12/2026</div>
+ <h1 style="font-size:46pt;margin-top:22mm">Piano editoriale<br>video SIFT</h1>
+ <p class="lead" style="color:rgba(244,245,243,.85)">12 video intorno a un solo gesto: leggere un’azienda prima di parlarle. Educational, ma con un momento fisso in ogni video che fa capire cosa facciamo noi.</p>
+ <div class="claim" style="position:absolute;left:18mm;bottom:28mm">Tra le righe,<br><em>oltre la lista.</em></div>
+ <div class="ft">Sostituisce la versione del 23/11/2026 · Davis</div>
+</section>
+
+<!-- 2 cosa cambia -->
+<section class="pg">
+ <div class="ey">Cosa cambia rispetto al 23/11</div>
+ <h2>Meno video, nessun doppione, il prodotto in ogni video</h2>
+ <div class="cols c2">
+  <div class="box"><h3>Da 16 a 12 video, sempre 2 a settimana</h3><p>Lavorando sui primi video, alcuni temi del piano si sono rivelati già coperti. Si tolgono i doppioni, non si uniscono due temi nello stesso video: ogni video resta una sola idea.</p>
+   <ul style="margin-top:3mm"><li>Il 5 (una novità come motivo per scrivere) è già nel video 2.</li><li>Il 10 (messaggio generico contro specifico) è già nel video 3.</li><li>4, 13 e 14 diventano un solo video: un’azienda letta dall’inizio alla fine.</li><li>6 e 12 diventano un solo video sulle persone.</li></ul></div>
+  <div class="box"><h3>Le altre decisioni</h3><ul>
+   <li><b>Si capisce cosa facciamo.</b> Ogni video chiude con un momento fisso e breve sul prodotto, prima del claim.</li>
+   <li><b>La forza è la lettura, non il dato.</b> I video mostrano segnali, poi la lettura, poi l’ipotesi da verificare.</li>
+   <li><b>Dinamicità</b> dal cambio di schermate (una ogni 2,5-3,5 s), non dalla velocità del testo.</li>
+   <li><b>Niente voce:</b> solo grafica ed effetti sonori.</li>
+   <li><b>La frase fissa</b> «Il vantaggio non è scrivere prima. È scrivere sapendo.» arriva al video 5, non all’8.</li>
+   <li><b>Ogni video ha un gancio</b>: una tensione da risolvere nel primo fotogramma.</li></ul></div>
+ </div>
+ <div class="ft">SIFT · Piano editoriale video · 2</div>
+</section>
+
+<!-- 3 obiettivo e necessità -->
+<section class="pg">
+ <div class="ey">Obiettivo</div>
+ <h2>Far contattare SIFT da chi guarda</h2>
+ <p class="lead">Il video fa riconoscere il problema e fa capire chi lo risolve. Report Zero e demo restano materiale di appoggio, da mostrare quando la conversazione è già iniziata.</p>
+ <div class="need">La necessità che copriamo: sapere cosa sta cambiando in un’azienda prima di scriverle o di incontrarla.</div>
+ <div class="flow">
+  <div><b>I segnali</b>Dati di qualità: flussi doganali, visure e bilanci, segnali dal web.</div><span>→</span>
+  <div class="m"><b>La lettura</b>I nostri sistemi li mettono insieme e li interpretano. È la nostra forza.</div><span>→</span>
+  <div><b>L’ipotesi</b>Cosa potrebbe servire a quell’azienda, da verificare con il cliente.</div>
+ </div>
+ <p class="mut" style="margin-top:6mm">Non si dice che le aziende siano monitorate in continuo, né che si conoscano le intenzioni di acquisto. SIFT non è presentato come intelligenza artificiale: si dice «noi» o «i nostri sistemi».</p>
+ <div class="ft">SIFT · Piano editoriale video · 3</div>
+</section>
+
+<!-- 4 SIFT in breve -->
+<section class="pg">
+ <div class="ey">SIFT in breve</div>
+ <h2>Software e servizio per leggere le aziende</h2>
+ <div class="cols c3">
+  <div class="box"><h3>ARGUS</h3><p>Cerca aziende da una descrizione scritta con parole proprie e mostra perché ognuna è in lista, con prove.</p><p class="mut" style="margin-top:2mm">Da mostrare sul «perché», mai come «trova aziende».</p></div>
+  <div class="box"><h3>LYNX</h3><p>Parte dalla scheda di un’azienda: panoramica, direzione, persone, concorrenti, preparazione dell’incontro.</p></div>
+  <div class="box"><h3>Il servizio</h3><p>Le letture si fanno insieme al cliente: il modello è misto, software più servizio.</p></div>
+ </div>
+ <div class="box m" style="margin-top:7mm"><h3>Il momento fisso in ogni video</h3><p>Negli ultimi 3-4 secondi prima del claim: tre segnali, la linea che li unisce (come nel video 2), una riga sola di lettura. Sempre uguale nella forma, così dopo pochi video chi segue sa cosa fa cosa. Non diventa pubblicità perché è breve e ripetuto.</p></div>
+ <div class="ft">SIFT · Piano editoriale video · 4</div>
+</section>
+
+<!-- 5 fonti -->
+<section class="pg">
+ <div class="ey">Cosa possiamo mostrare</div>
+ <h2>Solo segnali che il prodotto copre davvero</h2>
+ <div class="cols c3">
+  <div class="box m"><h3>Confermati, con fonte e data</h3><ul><li>Autorizzazioni edilizie (albo)</li><li>Offerte di lavoro e ruoli cercati</li><li>Comunicati aziendali</li><li>Flussi doganali (import ed export)</li><li>Nuovi mercati esteri</li><li>Nuovi clienti e partner dichiarati</li><li>Movimenti dei concorrenti</li><li>Visure e bilanci: amministratori, soci, sedi, fatturato</li></ul></div>
+  <div class="box"><h3>Confermati, senza mostrare la fonte</h3><ul><li>Organigramma e ruoli chiave</li><li>Recensioni e reputazione</li></ul><p class="mut" style="margin-top:3mm">Si mostra solo la data o nulla. Le persone solo con il ruolo, mai con il nome. Le recensioni servono alla lettura di chi scrive, mai dentro il messaggio al cliente.</p></div>
+  <div class="box"><h3>Da non usare</h3><ul><li><b>In attesa:</b> difficoltà (procedure, cassa integrazione). Anche se coperte, rischiano di sembrare avvoltoi.</li><li><b>Non confermati:</b> marchi, brevetti, certificazioni, aiuti pubblici, gare, fiere, impianti energia.</li></ul></div>
+ </div>
+ <div class="ft">SIFT · Piano editoriale video · 5</div>
+</section>
+
+<!-- 6 regole -->
+<section class="pg">
+ <div class="ey">Regole per tutti i video</div>
+ <h2>Dieci regole che valgono sempre</h2>
+ <div class="cols c4" style="row-gap:5mm">
+  <div class="box"><div class="n">01</div><p>Parole di tutti i giorni, nessun gergo.</p></div>
+  <div class="box"><div class="n">02</div><p>La persona nel video sbaglia per mancanza di informazione, mai di mestiere.</p></div>
+  <div class="box"><div class="n">03</div><p>Nessun nome di azienda reale. Casi inventati con «esempio illustrativo».</p></div>
+  <div class="box"><div class="n">04</div><p>Ogni informazione ha fonte e data, salvo organigramma e recensioni.</p></div>
+  <div class="box"><div class="n">05</div><p>SIFT non è presentato come IA: «noi», «i nostri sistemi».</p></div>
+  <div class="box"><div class="n">06</div><p>Nessun prezzo e nessuna promessa di opportunità certe. Le esigenze sono ipotesi.</p></div>
+  <div class="box"><div class="n">07</div><p>Ogni apertura è diversa dalle altre, con un gancio nel primo fotogramma.</p></div>
+  <div class="box"><div class="n">08</div><p>Una schermata ogni 2,5-3,5 s, con il tempo di leggere: 0,3 s a parola più 0,6 s.</p></div>
+  <div class="box"><div class="n">09</div><p>Ogni video mostra cosa facciamo, nel momento fisso prima del claim.</p></div>
+  <div class="box"><div class="n">10</div><p>Ogni video chiude sul claim «Tra le righe, oltre la lista.» e il sito.</p></div>
+ </div>
+ <div class="ft">SIFT · Piano editoriale video · 6</div>
+</section>
+
+<!-- 7 calendario 1-6 -->
+<section class="pg">
+ <div class="ey">I 12 video · settimane 1-3</div>
+ <h2>Un tema nuovo per ogni video</h2>
+ <table>
+  <tr><th>#</th><th>Titolo di lavoro</th><th>Gancio (primo fotogramma)</th><th>Formato</th><th>Cosa mostra di SIFT</th><th>Stato</th></tr>
+  <tr><td class="k">1</td><td><b>Cosa sapete di noi?</b></td><td>La domanda del cliente in chat, timer che corre</td><td>Imbarazzo in riunione</td><td>LYNX, preparazione dell’incontro</td><td><span class="st s1">finale</span></td></tr>
+  <tr><td class="k">2</td><td><b>Come fai a saperlo?</b></td><td>Un solo messaggio di aggancio</td><td>Chat, poi la scheda con 3 fonti</td><td>ARGUS e LYNX, segnali con fonte e data</td><td><span class="st s2">in lavorazione</span></td></tr>
+  <tr><td class="k">3</td><td><b>Il costo di non sapere</b></td><td>«La posta di un responsabile acquisti.»</td><td>Il punto di vista di chi riceve: 23 email che parlano di sé, una che parla di lui</td><td>LYNX, il segnale che apre il messaggio</td><td><span class="st s2">in revisione audio</span></td></tr>
+  <tr><td class="k">4</td><td><b>Un’azienda letta dall’inizio alla fine</b></td><td>«Stanno assumendo 5 persone. Crescono?»</td><td>Indovinello: le recensioni ribaltano la lettura</td><td>LYNX, la scheda completa: un dato da solo inganna</td><td><span class="st s3">da approvare</span></td></tr>
+  <tr><td class="k">5</td><td><b>Lo faccio già</b></td><td>Un cronometro parte: «Prepara una call. Via.»</td><td>Gara: tante schede aperte contro una sola lettura</td><td>Il bisogno: il tempo. Prima volta della frase fissa</td><td><span class="st s4">gancio ok</span></td></tr>
+  <tr><td class="k">6</td><td><b>Descrivi chi cerchi con parole tue</b></td><td>«Scrivi chi cerchi come lo diresti a un collega.»</td><td>Testo scritto a macchina, poi aziende con il loro perché</td><td>ARGUS, perché ogni azienda è in lista</td><td><span class="st s4">gancio ok</span></td></tr>
+ </table>
+ <div class="ft">SIFT · Piano editoriale video · 7</div>
+</section>
+
+<!-- 8 calendario 7-12 -->
+<section class="pg">
+ <div class="ey">I 12 video · settimane 4-6</div>
+ <h2>Dal caso all’abitudine, poi l’invito</h2>
+ <table>
+  <tr><th>#</th><th>Titolo di lavoro</th><th>Gancio (primo fotogramma)</th><th>Formato</th><th>Cosa mostra di SIFT</th><th>Stato</th></tr>
+  <tr><td class="k">7</td><td><b>Chi contattare, chi aspettare, chi lasciar stare</b></td><td>Tre aziende, tre semafori</td><td>Verde, giallo, rosso: leggere serve anche a dire di no</td><td>ARGUS, le prove per scegliere</td><td><span class="st s4">gancio ok</span></td></tr>
+  <tr><td class="k">8</td><td><b>A chi stai scrivendo davvero?</b></td><td>«È arrivato un nuovo responsabile acquisti.»</td><td>Chi è nuovo rifà la lista dei fornitori</td><td>LYNX, le persone (solo il ruolo)</td><td><span class="st s3">da confermare</span></td></tr>
+  <tr><td class="k">9</td><td><b>Chi ha già parlato con loro?</b></td><td>«I loro due concorrenti hanno aperto in Polonia. E loro?»</td><td>Indovinello sui concorrenti, ipotesi da verificare</td><td>LYNX, i concorrenti</td><td><span class="st s3">da confermare</span></td></tr>
+  <tr><td class="k">10</td><td><b>Da dove arriva quello che compra?</b></td><td>Un container che parte dalla Corea</td><td>Mappa e viaggio</td><td>Flussi doganali</td><td><span class="st s4">gancio ok</span></td></tr>
+  <tr><td class="k">11</td><td><b>Cinque minuti prima della riunione</b></td><td>«5:00» e il conto alla rovescia</td><td>Corsa contro il tempo</td><td>LYNX, preparazione dell’incontro</td><td><span class="st s3">da confermare</span></td></tr>
+  <tr><td class="k">12</td><td><b>Il passo successivo: scriverci</b></td><td>«In questi video abbiamo letto 11 aziende. La prossima è la tua.»</td><td>Montaggio delle aziende dei video, poi l’invito</td><td>Il servizio: leggiamo insieme</td><td><span class="st s3">da confermare</span></td></tr>
+ </table>
+ <p class="mut" style="margin-top:5mm">Invito per fase: video 1-4 una domanda a cui rispondere; 5-8 «dicci quale informazione ti manca»; 9-11 «raccontaci un caso»; 12 il contatto esplicito, senza vendere niente.</p>
+ <div class="ft">SIFT · Piano editoriale video · 8</div>
+</section>
+
+<!-- 9 produzione e pubblicazione -->
+<section class="pg">
+ <div class="ey">Come si lavora</div>
+ <h2>Come si producono e come si pubblicano</h2>
+ <div class="cols c2">
+  <div class="box"><h3>Produzione</h3><ul>
+   <li>Grafica animata e testo prodotti con Claude, senza attori, riprese né voce.</li>
+   <li>Formato 4:5, 30 fotogrammi al secondo, durata indicativa 30-40 secondi.</li>
+   <li>Testo approvato prima, poi i fotogrammi chiave, poi il render.</li>
+   <li>Effetti sonori dalle librerie di Davis. Nel video 3, in via eccezionale, anche suoni generati con earshot.</li>
+   <li>Prima della consegna, controllo dei fotogrammi: impaginazione, tempi di lettura, testi, sincronia degli effetti.</li></ul></div>
+  <div class="box"><h3>Pubblicazione</h3><ul>
+   <li>2 video a settimana, martedì e giovedì mattina tra le 8 e le 10.</li>
+   <li>Testo del post breve, 2-4 righe, che chiude con una domanda. Mai «Se ti interessa».</li>
+   <li>Il post non ripete il video: parla del bisogno, non del meccanismo.</li>
+   <li>Link nel primo commento, diverso per ogni video e canale.</li>
+   <li>Primo messaggio in 3 tocchi: osservazione, video, una riga.</li></ul></div>
+ </div>
+ <div class="ft">SIFT · Piano editoriale video · 9</div>
+</section>
+
+<!-- 10 controlli -->
+<section class="pg">
+ <div class="ey">Controlli e decisioni</div>
+ <h2>Si decide a blocchi di quattro video</h2>
+ <div class="cols c3">
+  <div class="box"><h3>Dopo i video 4, 8 e 12</h3><p>Tre scelte: andare avanti, cambiare la faccia del tema, fermarsi. Si guardano i commenti spontanei e le risposte, una per una.</p></div>
+  <div class="box"><h3>Dopo i primi quattro</h3><p>6 persone del target: «che cosa fa SIFT e quale problema risolve?». Non è passato se dicono «trova aziende» o «aiuta a scrivere messaggi».</p></div>
+  <div class="box"><h3>Prima dei video nuovi</h3><p>Far vedere solo il primo fotogramma di 3-4 ganci e chiedere: «lo guarderesti fino in fondo?».</p></div>
+ </div>
+ <div class="cols c4" style="margin-top:8mm">
+  <div class="box"><div class="n">4 su 6</div><p>spiegano il problema senza aiuto</p></div>
+  <div class="box"><div class="n">4 su 6</div><p>riconoscono un’esperienza concreta</p></div>
+  <div class="box"><div class="n">4 su 6</div><p>vedono la differenza da una lista di nominativi</p></div>
+  <div class="box"><div class="n">2</div><p>interlocutori disposti ad approfondire un caso</p></div>
+ </div>
+ <p class="mut" style="margin-top:5mm">Soglie esplorative, non benchmark statistici: servono a decidere cosa approfondire.</p>
+ <div class="ft">SIFT · Piano editoriale video · 10</div>
+</section>
+
+<!-- 11 aperti -->
+<section class="pg">
+ <div class="ey">Rischi e punti aperti</div>
+ <h2>Cosa può andare storto e cosa manca</h2>
+ <div class="cols c2">
+  <div class="box"><h3>Rischi</h3><ul>
+   <li>Con 12 video l’invito esplicito arriva prima: va fatto solo se i commenti dei primi blocchi sono buoni.</li>
+   <li>Il momento fisso sul prodotto può stancare se si allunga: resta sotto i 4 secondi.</li>
+   <li>Mostrare ARGUS come «trova aziende» ci fa sembrare l’ennesima lista.</li>
+   <li>Lo scraping: le etichette delle fonti a schermo restano generiche dove serve.</li>
+   <li>Due video a settimana sono un carico alto: da riverificare dopo il primo blocco.</li></ul></div>
+  <div class="box"><h3>Punti aperti</h3><ul>
+   <li>Collab: va mostrato nella serie o no?</li>
+   <li>Difficoltà delle aziende: usarle o no (in attesa).</li>
+   <li>Video 4, 8, 9, 11 e 12: approvare ganci e testi.</li>
+   <li>«Senza passarci ore»: serve un dato reale prima di dirlo nel video 5.</li>
+   <li>Effetti ufficiali per il video 3, per tenere la serie coerente nel suono.</li>
+   <li>Nomi inventati delle aziende: verifica sul registro imprese.</li>
+   <li>Chi risponde ai contatti e in quanto tempo.</li></ul></div>
+ </div>
+ <div class="ft">SIFT · Piano editoriale video · 11</div>
+</section>
+
+</body></html>
