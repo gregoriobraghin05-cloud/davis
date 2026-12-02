@@ -1,0 +1,49 @@
+<!-- @dsCard height=288 -->
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>SIFT</title>
+<style>
+  html, body { margin:0; height:100%; }
+  body { background:var(--carta); color:var(--inchiostro); font-family:var(--font-sans); overflow:hidden; }
+  .cover { position:relative; height:288px; overflow:hidden; }
+  .art { position:absolute; top:0; left:480px; width:480px; height:288px; overflow:hidden; }
+  .art svg { display:block; width:480px; height:288px; }
+  .verde { fill:var(--verde); }
+  .menta { fill:var(--menta); }
+  .corallo { fill:var(--corallo); }
+  .ink { fill:var(--inchiostro); }
+  .v2 { fill:var(--verde2); }
+  .riga { stroke:var(--carta); stroke-width:2; }
+  .sq { rx:var(--radius-sm); }
+  .words { position:absolute; left:var(--margine-video); bottom:var(--space-5); max-width:440px; }
+  .name { margin:0; font-size:120px; line-height:.9; font-weight:800; letter-spacing:-.04em; color:var(--inchiostro); }
+  .tag { margin:var(--space-2) 0 0 4px; font-size:14px; line-height:20px; color:var(--muto); }
+</style>
+</head>
+<body>
+<div class="cover">
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 480 288" width="480" height="288">
+<!--
+  blocks      verde 200×288 slab bled top and bottom (the brand) · verde2 120×160 · inchiostro 120×120 bleeding right · menta 96×40 (the accent, the highlighter) · corallo 40×16 once (only ever a signal) ≈ 40% of 960×288
+  arrangement one tall verde slab with satellites stepped down to the right, gutters space-3 (24px)
+  pattern     editorial "tra le righe": four hairline rules at riga-passo/2.5 = 40px pitch (space-5) cut in carta across the green blocks, the notebook lines the brand reads between
+  scales      space-3 24, space-5 40, radius-sm 10 on the small blocks; slab and inchiostro square (radius-0)
+-->
+<rect class="verde" x="24" y="0" width="200" height="288"/>
+<rect class="v2" x="248" y="64" width="120" height="160"/>
+<rect class="ink" x="392" y="104" width="120" height="120"/>
+<rect class="menta sq" x="248" y="24" width="96" height="40" transform="rotate(-1 296 44)"/>
+<rect class="corallo sq" x="392" y="248" width="40" height="16"/>
+<line class="riga" x1="24" y1="104" x2="368" y2="104"/>
+<line class="riga" x1="24" y1="144" x2="368" y2="144"/>
+<line class="riga" x1="24" y1="184" x2="368" y2="184"/>
+<line class="riga" x1="24" y1="224" x2="224" y2="224"/>
+</svg>
+</div>
+<div class="words"><p class="name">SIFT</p><p class="tag">Tre direzioni di brand per la serie video. Tra le righe, oltre la lista.</p></div>
+</div>
+</body>
+</html>
