@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:"Inter";src:url("../assets/fonts/Inter-Regular.otf");font-weight:400}@font-face{font-family:"Inter";src:url("../assets/fonts/Inter-SemiBold.otf");font-weight:600}@font-face{font-family:"Inter";src:url("../assets/fonts/Inter-Bold.otf");font-weight:700}@font-face{font-family:"Inter";src:url("../assets/fonts/Inter-ExtraBold.otf");font-weight:800}
+@font-face{font-family:"Archivo";src:url("../assets/fonts/Archivo-latin.woff2") format("woff2-variations");font-weight:100 900;font-stretch:62% 125%;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Archivo";src:url("../assets/fonts/Archivo-latin-ext.woff2") format("woff2-variations");font-weight:100 900;font-stretch:62% 125%}
+:root{--carta:#F4F5F3;--inchiostro:#1E2321;--verde:#0B3D33;--verde2:#0F5143;--menta:#5FD0B4;--corallo:#FF5A3C;--muto:#6B7370}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden;font-family:"Inter",sans-serif;color:var(--inchiostro)}
+#stage{position:absolute;left:0;top:0;width:1080px;height:1350px;overflow:hidden;background:var(--carta)}
+.L{position:absolute;left:0;top:0;width:1080px;height:1350px;display:none;overflow:hidden}
+.d{position:absolute;font-family:"Archivo",sans-serif;font-weight:900;font-stretch:112%;text-transform:uppercase;letter-spacing:-.02em;line-height:1;white-space:nowrap;transform-origin:0 70%}
+.bar{position:absolute;height:24px;transform-origin:0 50%}
+.ey{position:absolute;left:60px;font-size:40px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.ill{position:absolute;left:0;width:1080px;top:1282px;text-align:center;font-size:30px;font-weight:600}
+</style></head><body>
+<div id="stage">
+ <!-- 1 gancio: il numero -->
+ <div class="L" id="S1" style="background:var(--carta)">
+  <div class="d w" data-t="0" id="n23" style="left:-30px;top:20px;font-size:760px;letter-spacing:-.06em;transform-origin:30% 60%">23</div>
+  <div class="bar" data-t="1.25" style="left:60px;top:760px;width:300px;background:var(--corallo)"></div>
+  <div class="d w" data-t="0.55" style="left:60px;top:830px;font-size:124px">email.</div>
+  <div class="d w" data-t="0.85" style="left:60px;top:960px;font-size:124px">nessuna</div>
+  <div class="d w" data-t="1.05" style="left:60px;top:1090px;font-size:124px">risposta.</div>
+  <div class="ill" style="color:var(--muto)">esempio illustrativo</div>
+ </div>
+ <!-- 2 la posta: si barra -->
+ <div class="L" id="S2" style="background:var(--inchiostro)">
+  <div class="ey w" data-t="2.8" style="top:300px;color:rgba(244,245,243,.62)">La posta di chi compra</div>
+  <div class="d w" data-t="3.0" style="left:60px;top:430px;font-size:84px;color:var(--carta)">siamo leader.</div>
+  <div class="bar s" data-t="3.75" style="height:12px;left:48px;top:470px;background:var(--corallo)" data-of="0"></div>
+  <div class="d w" data-t="3.95" style="left:60px;top:610px;font-size:84px;color:var(--carta)">30 anni.</div>
+  <div class="bar s" data-t="4.65" style="height:12px;left:48px;top:650px;background:var(--corallo)" data-of="1"></div>
+  <div class="d w" data-t="4.85" style="left:60px;top:790px;font-size:84px;color:var(--carta)">nuovo catalogo.</div>
+  <div class="bar s" data-t="5.55" style="height:12px;left:48px;top:830px;background:var(--corallo)" data-of="2"></div>
+  <div class="ill" style="color:rgba(244,245,243,.5)">esempio illustrativo</div>
+ </div>
+ <!-- 3 parlano di sé -->
+ <div class="L" id="S3" style="background:var(--carta)">
+  <div class="d w" data-t="6.25" style="left:60px;top:360px;font-size:160px">parlano</div>
+  <div class="d w" data-t="6.5" style="left:60px;top:545px;font-size:160px">tutti</div>
+  <div class="bar" data-t="6.85" style="left:40px;top:722px;width:530px;height:184px;background:var(--corallo)"></div>
+  <div class="d w" data-t="6.75" style="left:60px;top:730px;font-size:160px">di sé.</div>
+  <div class="ill" style="color:var(--muto)">esempio illustrativo</div>
+ </div>
+ <!-- 4 l'unica a cui risponde -->
+ <div class="L" id="S4" style="background:var(--verde)">
+  <div class="ey w" data-t="8.45" style="top:300px;color:rgba(244,245,243,.72)">L'unica a cui risponde</div>
+  <div class="d w" data-t="8.7" style="left:60px;top:420px;font-size:122px;color:var(--menta)">il vostro</div>
+  <div class="d w" data-t="8.95" style="left:60px;top:552px;font-size:122px;color:var(--menta)">capannone</div>
+  <div class="d w" data-t="9.2" style="left:60px;top:684px;font-size:122px;color:var(--menta)">di udine.</div>
+  <div class="bar" data-t="9.6" style="left:60px;top:830px;width:560px;background:var(--menta)"></div>
+  <div class="w" data-t="10.1" style="position:absolute;left:60px;top:900px;font-size:42px;font-weight:600;color:var(--carta)">Albo del comune · 18 novembre</div>
+  <div class="ill" style="color:rgba(244,245,243,.55)">esempio illustrativo</div>
+ </div>
+ <!-- 5 questo parla di te -->
+ <div class="L" id="S5" style="background:var(--inchiostro)">
+  <div class="d w" data-t="12.45" style="left:60px;top:380px;font-size:184px;color:var(--carta)">questo</div>
+  <div class="d w" data-t="12.7" style="left:60px;top:570px;font-size:184px;color:var(--carta)">parla</div>
+  <div class="d w" data-t="12.95" style="left:60px;top:760px;font-size:184px;color:var(--menta)">di te.</div>
+  <div class="ill" style="color:rgba(244,245,243,.5)">esempio illustrativo</div>
+ </div>
+ <!-- 6 card finale -->
+ <div class="L" id="S6" style="background:var(--inchiostro)">
+  <img class="w" data-t="14.45" src="../assets/SIFT_simbolo_bianco_su_nero.png" style="position:absolute;left:44px;top:120px;width:320px;mix-blend-mode:screen;transform-origin:30% 50%">
+  <div class="d w" data-t="14.85" style="left:60px;top:520px;font-size:124px;color:var(--carta)">tra le</div>
+  <div class="d w" data-t="15.0" style="left:60px;top:640px;font-size:124px;color:var(--carta)">righe,</div>
+  <div class="d w" data-t="15.4" style="left:60px;top:780px;font-size:124px;color:var(--menta)">oltre la</div>
+  <div class="d w" data-t="15.55" style="left:60px;top:900px;font-size:124px;color:var(--menta)">lista.</div>
+  <div class="w" data-t="16.2" style="position:absolute;left:60px;top:1080px;font-size:40px;font-weight:700;color:var(--carta)">sifttechnology.com</div>
+  <div class="w" data-t="16.5" style="position:absolute;left:60px;top:1136px;font-size:32px;font-weight:500;color:#BFE9DD">leggere un’azienda prima di parlarle</div>
+ </div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const ex=x=>{x=cl(x);return x>=1?1:1-Math.pow(2,-10*x)};
+// tagli secchi tra le scene (regola della direzione C)
+const S=[["S1",0,2.8],["S2",2.8,6.2],["S3",6.2,8.4],["S4",8.4,12.4],["S5",12.4,14.4],["S6",14.4,18.1]];
+const W=[...document.querySelectorAll('.w')];
+const B=[...document.querySelectorAll('.bar')];
+// le barre che barrano prendono la larghezza della parola sopra
+document.fonts && document.fonts.ready.then(()=>{});
+function fitStrikes(){ const ws=[...document.querySelectorAll('#S2 .d')]; document.querySelectorAll('#S2 .bar.s').forEach(b=>{ const w=ws[+b.dataset.of]; b.style.width=(w.offsetWidth+24)+'px'; }); }
+window.setT=function(t){
+  window.__t=t;
+  S.forEach(([id,a,b])=>{ $(id).style.display=(t>=a&&t<b)?'block':'none'; });
+  if(t>=2.8&&t<6.2) fitStrikes();
+  // le parole entrano a blocchi, con un leggero eccesso di scala per 3 fotogrammi
+  W.forEach(e=>{ const a=+e.dataset.t; const on=t>=a; const p=ex((t-a)/.12);
+    e.style.opacity=on?1:0; e.style.transform=`scale(${1+.12*(1-p)})`; });
+  // le barre scattano da sinistra in 3 fotogrammi
+  B.forEach(e=>{ const a=+e.dataset.t; e.style.opacity=t>=a?1:0; e.style.transform=`scaleX(${ex((t-a)/.1)})`; });
+};
+window.setT(0);
+</script></body></html>
